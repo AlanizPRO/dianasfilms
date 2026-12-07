@@ -705,7 +705,7 @@ addEventListener("popstate",()=>{ if(modalHist) closeModal(true); });
 })();
 /* ---- Logo como marca de agua sobre los videos ---- */
 const _openVideoWM=openVideo;
-openVideo=function(v){ _openVideoWM(v); $("#mframe").insertAdjacentHTML("beforeend",`<img class="wm" src="img/logo-dianas.png" alt="" aria-hidden="true">`); };
+openVideo=function(v){ _openVideoWM(v);  };
 /* Abrir la sección o el video que venga en el enlace */
 (function(){
   const h=decodeURIComponent(location.hash.slice(1));
