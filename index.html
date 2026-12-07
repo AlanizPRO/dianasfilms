@@ -458,8 +458,9 @@ const CONTACTO = {
   whatsapp: "50588039928",
   email: "ventasdianafilms@gmail.com",
   email2: "carlosalanizfotografia@gmail.com",
-  facebook: "",
-  instagram: "",
+  facebook: "https://www.facebook.com/dianasfilms",
+  instagram: "https://www.instagram.com/dianasfilms.ni/",
+  phone2: "50581634924",
   youtube: "",
   tiktok: ""
 };
@@ -617,7 +618,8 @@ function renderContact(){
   if(CONTACTO.email) rows.push(["Correo de ventas",CONTACTO.email,"mailto:"+CONTACTO.email]);
   if(CONTACTO.email2) rows.push(["Correo",CONTACTO.email2,"mailto:"+CONTACTO.email2]);
   if(CONTACTO.instagram) rows.push(["Instagram","Instagram",CONTACTO.instagram]);
-  if(CONTACTO.facebook) rows.push(["Facebook","Carlos Alaniz Fotografía",CONTACTO.facebook]);
+  if(CONTACTO.facebook) rows.push(["Facebook","Dianas Films",CONTACTO.facebook]);
+  if(CONTACTO.phone2) rows.push(["Diana","+"+CONTACTO.phone2,"https://wa.me/"+CONTACTO.phone2]);
   if(CONTACTO.youtube) rows.push(["YouTube","YouTube",CONTACTO.youtube]);
   if(CONTACTO.tiktok) rows.push(["TikTok","TikTok",CONTACTO.tiktok]);
   $("#clist").innerHTML=rows.map(([k,v,u])=>`<a href="${u}" target="_blank" rel="noopener"><span>${v}</span><small>${k} ↗</small></a>`).join("");
