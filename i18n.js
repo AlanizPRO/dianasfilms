@@ -2,6 +2,14 @@
    El español es el original del sitio; el inglés se aplica desde un diccionario. */
 (function(){
 const D = {
+"Productora audiovisual · Nicaragua":"Video production company · Nicaragua",
+"En Dianas Films producimos video para marcas, empresas e instituciones en Nicaragua: coberturas de eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años detrás de cámara, con una mirada cinematográfica en cada proyecto.":"At Dianas Films we produce video for brands, companies and institutions in Nicaragua: corporate event coverage, commercials, animation and social media content. Over 20 years behind the camera, with a cinematic eye in every project.",
+"Han confiado en nosotros marcas como Moutai, Holcim y Unilever, entre otras.":"Brands such as Moutai, Holcim and Unilever, among others, have trusted us.",
+"Nosotros":"About us",
+"Somos una productora audiovisual nicaragüense con más de 20 años de experiencia. Trabajamos con marcas como Moutai, Holcim, Pulse Media, Unilever, Dove y TRESemmé: cubrimos sus eventos, producimos sus comerciales y creamos contenido mensual para sus redes.":"We are a Nicaraguan video production company with over 20 years of experience. We work with brands such as Moutai, Holcim, Pulse Media, Unilever, Dove and TRESemmé: we cover their events, produce their commercials and create monthly content for their social media.",
+"Nos encargamos de todo el proceso, desde la idea y el guion hasta el rodaje, la edición y la entrega en formato horizontal para web y vertical para redes. Al frente de cámara está Carlos Alaniz, fotógrafo y cinematógrafo.":"We handle the whole process, from the idea and the script to the shoot, the edit and the delivery in horizontal format for the web and vertical for social media. Behind the camera is Carlos Alaniz, photographer and cinematographer.",
+"Dianas Films · Productora audiovisual":"Dianas Films · Video production company",
+"Correo de ventas":"Sales email",
 /* Menú y encabezado */
 "Video":"Video","Fotografía":"Photography","Servicios":"Services","Sobre mí":"About me","Detrás de cámaras":"Behind the scenes","Contacto":"Contact","Portafolio":"Portfolio","Ver portafolio":"View portfolio","Ver más videos":"See more videos","Ver más fotos":"See more photos",
 "Fotografía · Video · Producción audiovisual · Nicaragua":"Photography · Video · Film production · Nicaragua",
@@ -52,7 +60,7 @@ const D = {
 "Pulse Media":"Pulse Media","SIMO":"SIMO","Moutai":"Moutai","Holcim":"Holcim","Unilever":"Unilever","TRESemmé":"TRESemmé","Dove":"Dove","Sedal":"Sedal","Axe":"Axe","Axe y TRESemmé":"Axe and TRESemmé","Seytu":"Seytu","FitStudio":"FitStudio","Gustazo":"Gustazo","Plaza Natura":"Plaza Natura","Tendencia Telecomunicaciones":"Tendencia Telecomunicaciones","Bansbach":"Bansbach","Savile":"Savile","Xedex":"Xedex","Wapas":"Wapas","Kreativos":"Kreativos","Mordor":"Mordor","Bienes Raíces":"Real Estate","Bienes raíces":"Real estate","Erick Bendaña":"Erick Bendaña","Erick Bendaña × TRESemmé":"Erick Bendaña × TRESemmé","Ebenezer Tola":"Ebenezer Tola","Expo Ferre":"Expo Ferre","Día Rojo Chontales":"Red Day Chontales","Activación":"Activation","Activación Septiembre":"September Activation","Evento Expo Ivette":"Expo Ivette Event","Expo Construir Crowne Plaza":"Expo Construir Crowne Plaza","Diplomas Lean In Girls Nicaphoto":"Lean In Girls Nicaphoto Diplomas","Ruta del Albañil Managua Nov":"Bricklayer's Route Managua Nov","Kickoff":"Kickoff","Masterclass":"Masterclass","Reel":"Reel","Reel Chocoart":"Chocoart Reel","Reel Don Mario":"Don Mario Reel","Cobertura Festival Chocoart":"Chocoart Festival Coverage","Campaña Todo Puede Pasar - INISER":"Todo Puede Pasar Campaign - INISER","Todo Puede Pasar":"Todo Puede Pasar","Doña Martha":"Doña Martha","Aniversario":"Anniversary","Cromart":"Cromart","Nutri Reto":"Nutri Reto","Nutri Reto Reel":"Nutri Reto Reel","Gustazo Chilate":"Gustazo Chilate","Industrial":"Industrial","Tutorial Ivania":"Ivania Tutorial","Producto Semilla de Jícaro":"Jícaro Seed Product","Producto Cacao":"Cacao Product","Producto Pinolillo":"Pinolillo Product","Producto Policereal":"Policereal Product","Casa Edificio Escala":"Escala Building House","Gustazo · Fotografía de producto":"Gustazo · Product photography","Moutai Redes Sociales":"Moutai Social Media","Moutai Lanzamiento Oficial Nicaragua":"Moutai Official Launch Nicaragua","Moutai Recap Olof Palme":"Moutai Olof Palme Recap","Reel 01 Oct":"Reel 01 Oct","Reel 02 Oct":"Reel 02 Oct","Reel 03 Oct":"Reel 03 Oct","Reel 01 Nov":"Reel 01 Nov","Reel 02 Nov":"Reel 02 Nov","Reel 03 Nov":"Reel 03 Nov","Dr. Matus · Reel 01 Oct":"Dr. Matus · Reel 01 Oct","Dr. Matus · Reel 02 Oct":"Dr. Matus · Reel 02 Oct","Dr. Matus · Reel 03 Oct":"Dr. Matus · Reel 03 Oct","Dr. Matus · Reel 01 Nov":"Dr. Matus · Reel 01 Nov","Dr. Matus · Reel 02 Nov":"Dr. Matus · Reel 02 Nov","Dr. Matus · Reel 03 Nov":"Dr. Matus · Reel 03 Nov",
 "Libdania Camoapa Highlight":"Libdania Camoapa Highlight","Elías":"Elías","Lourdes y Tadeo":"Lourdes & Tadeo","Academia Sonata":"Academia Sonata","Pico de Garza":"Pico de Garza","Fer Halloween":"Fer Halloween","Ponderosa":"Ponderosa","La Luz de Diana":"La Luz de Diana","Liberia":"Liberia",
 "Seguridad animado":"Animated safety","RMX subtitulado":"RMX subtitled",
-"Déjanos tu comentario":"Leave us your comment","Hola Carlos, quiero dejarte un comentario sobre tu página.":"Hi Carlos, I would like to leave you a comment about your website.",
+"Déjanos tu comentario":"Leave us your comment","Hola Dianas Films, quiero dejarte un comentario sobre tu página.":"Hi Dianas Films, I would like to leave you a comment about your website.",
 /* Fotos: títulos */
 "Atardecer":"Sunset","Cañaveral":"Sugarcane field","Charranes":"Terns","Charrán real":"Royal tern","Colibrí":"Hummingbird","Cortez amarillo":"Yellow cortez","Costa del Pacífico":"Pacific coast","Espátula rosada":"Roseate spoonbill","Fragata magnífica":"Magnificent frigatebird","Garcita verde":"Green heron","Garzón azulado":"Bluish heron","Gavilán en vuelo":"Hawk in flight","Girasol":"Sunflower","Guacamaya roja":"Scarlet macaw","Guardabarranco, ave nacional de Nicaragua":"Turquoise-browed motmot, Nicaragua's national bird","Jacamar colirrufo":"Rufous-tailed jacamar","Jacana en vuelo":"Jacana in flight","Jacana norteña":"Northern jacana","Laguna de Perlas de noche":"Laguna de Perlas at night","Luna llena":"Full moon","Macro":"Macro","Manglar":"Mangrove","Manos":"Hands","Martín pescador":"Kingfisher","Mochuelos":"Owls","Mono congo":"Howler monkey","Nadador":"Swimmer","Novia bajo el farol":"Bride under the lamp","Novios de noche":"Couple at night","Pajecitas":"Little pages","Panga en blanco y negro":"Panga in black and white","Panga en la orilla":"Panga on the shore","Pareja al atardecer":"Couple at sunset","Pareja en el muelle":"Couple at the pier","Pelícano blanco":"White pelican","Pelícano pardo":"Brown pelican","Pelícanos":"Pelicans","Perico verde":"Green parakeet","Pesca al atardecer":"Fishing at sunset","Pescador en panga":"Fisherman in a panga","Playero":"Sandpiper","Ramo de novia":"Bridal bouquet","Retrato en blanco y negro":"Black and white portrait","Retrato en la colina":"Portrait on the hill","Retrato infantil":"Child portrait","Sesión Jaguar":"Jaguar session","Sesión de pareja":"Couple session","Sesión en el mar":"Session at the sea","Sherwin-Williams Colormix":"Sherwin-Williams Colormix","Sueño de niña":"Girl's dream","Surf":"Surf","Tucancillo collarejo":"Collared aracari","Velero":"Sailboat","Volcán Concepción, Ometepe":"Concepción Volcano, Ometepe","Volcán y lago":"Volcano and lake","Águila pescadora":"Osprey","Celebración en grupo":"Group celebration","Búho de anteojos":"Spectacled owl","Ruta del Albañil":"Bricklayer's Route",
 /* Filtros de video/foto y tarjetas */
@@ -63,10 +71,10 @@ const D = {
 const RX = [
   [/^Boda (.+)$/, (m,n)=>"Wedding "+n.replace(/ y /g," & ")],
   [/^Ver (\d+) videos →$/, (m,n)=>"See "+n+" videos →"],
-  [/^Hola Carlos, vi tu portafolio y quiero cotizar: (.+)\.$/, (m,n)=>"Hi Carlos, I saw your portfolio and I'd like a quote for: "+n+"."],
+  [/^Hola Dianas Films, vi tu portafolio y quiero cotizar: (.+)\.$/, (m,n)=>"Hi Dianas Films, I saw your portfolio and I'd like a quote for: "+n+"."],
 ];
-const WA = "Hola Carlos, vi tu portafolio y quiero cotizar un proyecto.";
-D[WA] = "Hi Carlos, I saw your portfolio and I'd like to get a quote for a project.";
+const WA = "Hola Dianas Films, vi tu portafolio y quiero cotizar un proyecto.";
+D[WA] = "Hi Dianas Films, I saw your portfolio and I'd like to get a quote for a project.";
 
 let lang = "es";
 try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang") || "es"; } catch(e){}
@@ -136,7 +144,7 @@ let mo = null;
 const ES_TITLE = document.title;
 function apply(){
   document.documentElement.lang = lang==="en" ? "en" : "es";
-  document.title = lang==="en" ? "Carlos Alaniz · Photography and Video" : ES_TITLE;
+  document.title = lang==="en" ? "Dianas Films · Video production company in Nicaragua" : ES_TITLE;
   const btn = document.getElementById("langbtn");
   if(btn){ btn.textContent = lang==="en" ? "ES" : "EN"; btn.setAttribute("aria-label", lang==="en" ? "Cambiar a español" : "Switch to English"); }
   if(lang==="en"){
