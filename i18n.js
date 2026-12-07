@@ -13,8 +13,6 @@ const D = {
 "movimiento":"motion",
 "Dianas Films · Productora audiovisual":"Dianas Films · Video production company",
 "Correo de ventas":"Sales email",
-"Dianas Films en el set":"Dianas Films on set",
-"Dianas Films en acción":"Dianas Films in action",
 "Cuéntanos de tu proyecto y te enviamos una cotización.":"Tell us about your project and we will send you a quote.",
 /* Menú y encabezado */
 "Video":"Video","Fotografía":"Photography","Servicios":"Services","Sobre mí":"About me","Detrás de cámaras":"Behind the scenes","Contacto":"Contact","Portafolio":"Portfolio","Ver portafolio":"View portfolio","Ver más videos":"See more videos","Ver más fotos":"See more photos",

@@ -466,7 +466,7 @@ const CONTACTO = {
 const HOJA_TITULOS = ""; // desactivado: Carlos prefiere que Claude edite todo desde el chat
 const HERO_VIDEO = "";     // id de Drive de un video para el fondo del inicio (opcional)
 const RETRATO = "img/diana-carlos.jpg";  // tu foto para "Sobre mí"
-const DETRAS = ["local:diana-1", "bts-2-17", "local:diana-2", "bts-3-7", "local:diana-3", "bts-1-8", "local:diana-4", "bts-3-9", "local:diana-5", "bts-2-0", "local:diana-6", "bts-3-11", "local:diana-7", "bts-1-14", "local:diana-8", "bts-3-12", "bts-1-18", "bts-3-14", "bts-2-29", "bts-3-16", "bts-1-28", "bts-3-17", "bts-2-10", "bts-3-18", "bts-1-0", "bts-3-20", "bts-1-7", "bts-3-21", "bts-1-9", "bts-3-22", "bts-1-12", "bts-3-23", "bts-1-22", "bts-1-27", "bts-2-23"];  // fotos de "Detrás de cámaras" (carpeta https://carlosalanizfotografia.com/fotos/)
+const DETRAS = ["bts-2-17", "bts-3-7", "bts-1-8", "bts-3-9", "bts-2-0", "bts-3-11", "bts-1-14", "bts-3-12", "bts-1-18", "bts-3-14", "bts-2-29", "bts-3-16", "bts-1-28", "bts-3-17", "bts-2-10", "bts-3-18", "bts-1-0", "bts-3-20", "bts-1-7", "bts-3-21", "bts-1-9", "bts-3-22", "bts-1-12", "bts-3-23", "bts-1-22", "bts-1-27", "bts-2-23"];  // fotos de "Detrás de cámaras" (carpeta https://carlosalanizfotografia.com/fotos/)
 
 // Videos destacados (el primero sale en grande). Se muestran al entrar a la sección.
 const DESTACADOS = ["holcim-seguridad-v05", "131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe", "1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY", "1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu", "1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2", "1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T", "1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh", "1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD"];
@@ -623,9 +623,8 @@ function renderContact(){
   $("#clist").innerHTML=rows.map(([k,v,u])=>`<a href="${u}" target="_blank" rel="noopener"><span>${v}</span><small>${k} ↗</small></a>`).join("");
 }
 
-const fotoDetras=(s,t)=>s.startsWith("local:")?`img/detras/${t}/${s.slice(6)}.jpg`:`https://carlosalanizfotografia.com/fotos/${t}/${s}.jpg`;
-$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="${fotoDetras(s,'m')}" alt="Dianas Films en el set"></button>`).join("");
-$("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:fotoDetras(s,'g'),cat:"Detrás de cámaras",title:"Dianas Films en acción"})),+b.dataset.i));
+$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="https://carlosalanizfotografia.com/fotos/m/${s}.jpg" alt="Carlos Alaniz trabajando"></button>`).join("");
+$("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:`https://carlosalanizfotografia.com/fotos/g/${s}.jpg`,cat:"Detrás de cámaras",title:"Carlos Alaniz en acción"})),+b.dataset.i));
 $("#track").innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${c}</span>`).join("");
 $("#statVideos").textContent=VIDEOS.length+"+";
 $("#yr").textContent=new Date().getFullYear();
