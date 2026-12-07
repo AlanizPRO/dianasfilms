@@ -279,32 +279,77 @@ html:has(.modal.open),body:has(.modal.open){overscroll-behavior:none}
 .toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 18px;font:500 .8rem Inter;z-index:300;opacity:0;transition:opacity .25s;pointer-events:none}
 .toast.show{opacity:1}
 
-/* ===== Diseño propio de Dianas Films: blanco y negro, títulos con serifa ===== */
-:root{--bg:#fbfbf9;--bg2:#f1f1ee;--card:#ecebe7;--line:#dddcd6;--text:#141414;--muted:#66655f;--accent:#141414;--accent2:#141414;color-scheme:light}
-nav.solid{background:rgba(251,251,249,.92)}
-.hero-bg{background:var(--bg)!important}.hero-bg::after,.grain{display:none}
-.hero p{color:#3a3a36}
-.hero h1 em{font-style:italic;color:var(--text)}
-.btn.primary{background:#141414;border-color:#141414;color:#fbfbf9}
-.btn.primary:hover{background:transparent;color:#141414}
-.hero-slides{height:min(72vh,760px)}
-.hero-slides img{animation:none!important;opacity:1!important;object-position:70% 35%!important}
-@media (max-width:860px){.hero-slides{height:52vh}}
-.vcard,.modal,.svc{--text:#f2f2f0;--muted:#c4c3bd;--accent:#f2f2f0;--line:#2a2a2e}
-.svc h3{color:#f2f2f0}
-.services{grid-template-columns:repeat(2,1fr)}
-@media (max-width:860px){.services{grid-template-columns:1fr}}
-.about p{color:#3a3a36}
-.vcard .info h3,.vcard .play{color:#f2f2f0}
-.vcard .ph{color:#9a9a94}.track span{color:#b9b8b2}
-.vgroup b,.stat b{color:#141414}
+/* ===== Dianas Films · diseño oscuro con detalles blancos/plateados ===== */
+:root{--bg:#0c0c0d;--bg2:#141416;--card:#19191c;--line:#2b2b2f;--text:#f1f1ef;--muted:#a2a29c;--accent:#e6e6e2;--accent2:#bfbfba;color-scheme:dark}
+body{background:var(--bg)}
+nav.solid{background:rgba(12,12,13,.92)}
+h1,h2,h3,.display{font-family:Inter,system-ui,sans-serif!important;font-weight:700;letter-spacing:-.035em;line-height:1.02}
+h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;letter-spacing:0}
+.eyebrow{color:var(--accent2)}
+.btn{border-radius:999px}
+.btn.primary{background:#f1f1ef;border-color:#f1f1ef;color:#111}
+.btn.primary:hover{background:transparent;color:#f1f1ef}
+.filters button{border-radius:999px}
+.filters button.on{background:#f1f1ef;color:#111;border-color:#f1f1ef}
+.vcard{border-radius:12px}
+.vgroup b,.stat b,.svc .n{color:#f1f1ef;font-family:Inter,sans-serif!important;font-weight:700}
+.about p{color:#cfcfca}
+.hero p{color:#cfcfca}
+/* Portada en 3 partes */
+.hx{padding:0!important;min-height:0}
+.hx .hx-grid{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;padding-top:84px}
+.hx-main{margin:0;overflow:hidden}
+.hx-main img{width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;display:block;filter:grayscale(1) contrast(1.05)}
+.hx-text{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 28px}
+.hx-line{width:44px;height:2px;background:#f1f1ef;margin-bottom:26px}
+.hx h1{margin:0 0 18px;font-size:inherit}
+.hx h1 span{display:block}
+.hx .t1{font-family:Inter,sans-serif;font-weight:300;font-size:clamp(2rem,3.4vw,3.3rem);letter-spacing:.32em;text-transform:uppercase;margin-right:-.32em}
+.hx .t2{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.3rem,2vw,1.9rem);color:var(--muted);margin:6px 0 2px}
+.hx .t3{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(2.8rem,5.4vw,5.4rem);line-height:1;color:#fff;letter-spacing:-.01em}
+.hx .eyebrow{margin:8px 0 14px}
+.hx p{max-width:420px;font-size:.98rem;margin:0 auto 6px}
+.hx .cta{justify-content:center;margin-top:22px}
+.hx-play span{display:inline-grid;place-items:center;width:28px;height:28px;border:1px solid currentColor;border-radius:50%;font-size:.7rem;margin-right:4px}
+.hx-collage{grid-column:1/-1;display:grid;grid-template-columns:repeat(5,1fr);gap:0;height:clamp(110px,17vw,240px);margin-top:6px}
+.hx-collage img{width:100%;height:100%;object-fit:cover;display:block;clip-path:polygon(9% 0,100% 0,91% 100%,0 100%);margin:0 -4%;width:108%}
+.hx-collage img:first-child{clip-path:polygon(0 0,100% 0,91% 100%,0 100%);margin-left:0}
+.hx-collage img:last-child{clip-path:polygon(9% 0,100% 0,100% 100%,0 100%);margin-right:0}
+@media (max-width:860px){
+  .hx .hx-grid{grid-template-columns:1fr;padding-top:68px}
+  .hx-text{padding:30px 18px 26px}
+  .hx-collage{height:120px}
+}
+/* Accesos con ícono */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.tiles a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 10px;text-decoration:none;color:var(--text);border-right:1px solid var(--line);transition:background .2s}
+.tiles a:last-child{border-right:0}
+.tiles a:hover{background:#1d1d20}
+.tiles svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.5}
+.tiles b{font-weight:600;font-size:1.02rem}
+.tiles small{color:var(--muted);font-size:.78rem}
+@media (max-width:600px){.tiles b{font-size:.86rem;text-align:center}.tiles small{display:none}}
+/* Video destacado */
+.vdest{padding:90px 0}
+.vdest-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:center}
+.vdest h2{font-size:clamp(2.2rem,4.4vw,3.6rem);margin:10px 0 16px}
+.vdest p{color:var(--muted);margin-bottom:22px}
+.vdest-player{border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}
+.vdest-player video{width:100%;height:100%;display:block;object-fit:cover}
+@media (max-width:860px){.vdest{padding:60px 0}.vdest-grid{grid-template-columns:1fr;gap:24px}}
+/* Formulario de contacto a WhatsApp */
+.wform{margin-top:26px;max-width:440px;display:grid;gap:10px}
+.wform label{font-size:.8rem;color:var(--muted)}
+.wform input,.wform textarea{width:100%;background:var(--card);border:1px solid var(--line);color:var(--text);border-radius:10px;padding:12px 14px;font:400 .95rem Inter}
+.wform textarea{min-height:110px;resize:vertical}
+.wform small{color:var(--muted);font-size:.75rem}
 </style>
 </head>
 <body>
 
 <nav id="nav">
   <div class="wrap">
-    <a href="#inicio" class="logo"><img src="img/logo-negro.png" alt="Dianas Films · Productora audiovisual" width="900" height="159"></a>
+    <a href="#inicio" class="logo"><img src="img/logo.png" alt="Dianas Films · Productora audiovisual" width="900" height="159"></a>
     <button class="burger" aria-label="Menú" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
     <div class="links" onclick="this.classList.remove('open')">
       <a href="#video">Video</a>
@@ -316,20 +361,35 @@ nav.solid{background:rgba(251,251,249,.92)}
   </div>
 </nav>
 
-<header class="hero" id="inicio">
-  <div class="hero-bg" id="heroBg"></div>
-  <div class="grain"></div>
-  <div class="wrap">
-    <div class="eyebrow">Productora audiovisual · Nicaragua</div>
-    <h1>Tu marca,<br>en <em>movimiento</em></h1>
-    <p>En Dianas Films producimos video para marcas, empresas e instituciones en Nicaragua: coberturas de eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años detrás de cámara, con una mirada cinematográfica en cada proyecto.</p>
-    <p>Han confiado en nosotros marcas como Moutai, Holcim y Unilever, entre otras.</p>
-    <div class="cta">
-      <a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a>
-      <a href="#video" class="btn">Ver portafolio</a>
+<header class="hero hx" id="inicio">
+  <div class="hx-grid">
+    <figure class="hx-main"><img src="img/diana-portada.jpg" alt="Diana, de Dianas Films" loading="eager"></figure>
+    <div class="hx-text">
+      <span class="hx-line"></span>
+      <h1><span class="t1">Tu marca</span><span class="t2">en</span><span class="t3">movimiento.</span></h1>
+      <div class="eyebrow">Productora audiovisual · Nicaragua</div>
+      <p>En Dianas Films producimos video para marcas, empresas e instituciones en Nicaragua: coberturas de eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años detrás de cámara, con una mirada cinematográfica en cada proyecto.</p>
+      <div class="cta"><a href="#video" class="btn hx-play"><span>▷</span> Ver portafolio</a><a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a></div>
     </div>
+    <div class="hx-collage" aria-hidden="true"><img src="img/collage/1.jpg" alt=""><img src="img/collage/2.jpg" alt=""><img src="img/collage/3.jpg" alt=""><img src="img/collage/4.jpg" alt=""><img src="img/collage/5.jpg" alt=""></div>
   </div>
 </header>
+<div class="tiles" role="navigation" aria-label="Explora nuestro trabajo">
+  <a href="#video" data-cat="corporativo"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2"/></svg><b>Eventos corporativos</b><small>Lanzamientos · Activaciones · Ferias</small></a>
+  <a href="#video" data-cat="comercial"><svg viewBox="0 0 24 24"><rect x="2.5" y="6" width="13" height="12" rx="2"/><path d="M15.5 10l6-3v10l-6-3"/></svg><b>Comerciales y marca</b><small>Producto · Campañas · Animación</small></a>
+  <a href="#video" data-cat="redes"><svg viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg><b>Contenido para redes</b><small>Reels · Videos verticales</small></a>
+</div>
+<section class="vdest" id="destacado">
+  <div class="wrap vdest-grid">
+    <div>
+      <div class="eyebrow">Video destacado</div>
+      <h2>Producimos para marcas que quieren <em>destacar.</em></h2>
+      <p>Moutai · Lanzamiento oficial en Nicaragua. Cobertura, edición y recap listo para redes.</p>
+      <a class="btn" href="#contacto">Hablemos de tu proyecto</a>
+    </div>
+    <div class="vdest-player"><video src="https://carlosalanizfotografia.com/videos/web/131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe.mp4#t=0.1" controls playsinline preload="metadata"></video></div>
+  </div>
+</section>
 
 <div class="wrap">
   <div class="stats reveal">
@@ -423,6 +483,12 @@ nav.solid{background:rgba(251,251,249,.92)}
       <div class="eyebrow">Contacto</div>
       <h2>¿Hacemos algo juntos?</h2>
       <p style="color:var(--muted);max-width:420px;margin-top:18px">Cuéntanos de tu proyecto y te enviamos una cotización.</p>
+      <form class="wform" id="wform">
+        <label for="wnombre">Tu nombre</label><input id="wnombre" required maxlength="80" autocomplete="name">
+        <label for="wmsg">¿Qué te gustaría producir?</label><textarea id="wmsg" required maxlength="800"></textarea>
+        <button class="btn primary" type="submit">Enviar por WhatsApp ▸</button>
+        <small>Se abre WhatsApp con tu mensaje para que lo revises antes de enviarlo.</small>
+      </form>
       <p style="margin-top:22px"><a class="btn" href="https://wa.me/50588039928?text=Hola%20Dianas%20Films%2C%20quiero%20dejarte%20un%20comentario%20sobre%20tu%20p%C3%A1gina." target="_blank" rel="noopener">Déjanos tu comentario</a></p>
     </div>
     <div class="clist reveal" id="clist"></div>
@@ -458,9 +524,9 @@ const CONTACTO = {
   whatsapp: "50588039928",
   email: "ventasdianafilms@gmail.com",
   email2: "carlosalanizfotografia@gmail.com",
+  whatsapp2: "50581634924",
   facebook: "https://www.facebook.com/dianasfilms",
   instagram: "https://www.instagram.com/dianasfilms.ni/",
-  phone2: "50581634924",
   youtube: "",
   tiktok: ""
 };
@@ -615,23 +681,23 @@ function renderContact(){
   const rows=[];
   if(CONTACTO.whatsapp){ const u="https://wa.me/"+CONTACTO.whatsapp+"?text="+encodeURIComponent("Hola Dianas Films, vi tu portafolio y quiero cotizar un proyecto."); rows.push(["WhatsApp","+"+CONTACTO.whatsapp,u]); $("#wa").href=u; $("#wa").target="_blank"; }
   else $("#wa").style.display="none";
+  if(CONTACTO.whatsapp2){ rows.push(["WhatsApp Diana","+"+CONTACTO.whatsapp2,"https://wa.me/"+CONTACTO.whatsapp2+"?text="+encodeURIComponent("Hola Diana, vi la página de Dianas Films y quiero cotizar un proyecto.")]); }
   if(CONTACTO.email) rows.push(["Correo de ventas",CONTACTO.email,"mailto:"+CONTACTO.email]);
   if(CONTACTO.email2) rows.push(["Correo",CONTACTO.email2,"mailto:"+CONTACTO.email2]);
-  if(CONTACTO.instagram) rows.push(["Instagram","Instagram",CONTACTO.instagram]);
+  if(CONTACTO.instagram) rows.push(["Instagram","@dianasfilms.ni",CONTACTO.instagram]);
   if(CONTACTO.facebook) rows.push(["Facebook","Dianas Films",CONTACTO.facebook]);
-  if(CONTACTO.phone2) rows.push(["Diana","+"+CONTACTO.phone2,"https://wa.me/"+CONTACTO.phone2]);
   if(CONTACTO.youtube) rows.push(["YouTube","YouTube",CONTACTO.youtube]);
   if(CONTACTO.tiktok) rows.push(["TikTok","TikTok",CONTACTO.tiktok]);
   $("#clist").innerHTML=rows.map(([k,v,u])=>`<a href="${u}" target="_blank" rel="noopener"><span>${v}</span><small>${k} ↗</small></a>`).join("");
 }
 
-$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="https://carlosalanizfotografia.com/fotos/m/${s}.jpg" alt="Carlos Alaniz trabajando"></button>`).join("");
-$("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:`https://carlosalanizfotografia.com/fotos/g/${s}.jpg`,cat:"Detrás de cámaras",title:"Carlos Alaniz en acción"})),+b.dataset.i));
+const fotoDetras=(s,t)=>s.startsWith("local:")?`img/detras/${t}/${s.slice(6)}.jpg`:`https://carlosalanizfotografia.com/fotos/${t}/${s}.jpg`;
+$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="${fotoDetras(s,'m')}" alt="Dianas Films en el set"></button>`).join("");
+$("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:fotoDetras(s,'g'),cat:"Detrás de cámaras",title:"Dianas Films en acción"})),+b.dataset.i));
 $("#track").innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${c}</span>`).join("");
 $("#statVideos").textContent=VIDEOS.length+"+";
 $("#yr").textContent=new Date().getFullYear();
 if(HERO_VIDEO) $("#heroBg").insertAdjacentHTML("afterbegin",`<iframe src="https://drive.google.com/file/d/${HERO_VIDEO}/preview" allow="autoplay"></iframe>`);
-else document.querySelector(".hero .wrap").insertAdjacentHTML("afterbegin",`<div class="hero-slides"><img src="img/diana-portada.jpg" alt="Diana, de Dianas Films" loading="eager"></div>`);
 if(RETRATO) $("#portrait").innerHTML=`<img src="${RETRATO}" alt="Carlos Alaniz">`;
 
 renderVFilters(); renderVideos(); renderPhotos(); renderContact(); renderServicios();
@@ -731,6 +797,15 @@ addEventListener("popstate",()=>{ if(modalHist) closeModal(true); });
 /* ---- Logo como marca de agua sobre los videos ---- */
 const _openVideoWM=openVideo;
 openVideo=function(v){ _openVideoWM(v); $("#mframe").insertAdjacentHTML("beforeend",`<img class="wm" src="img/logo.png" alt="" aria-hidden="true">`); };
+/* ---- Dianas Films: accesos de la portada y formulario a WhatsApp ---- */
+document.querySelectorAll(".tiles a[data-cat]").forEach(t=>t.onclick=e=>{ e.preventDefault(); vcat=t.dataset.cat; vmarca=""; vanio=""; shown=12; renderVFilters(); renderVideos(); document.getElementById("video").scrollIntoView({behavior:"smooth"}); });
+(function(){ const f=document.getElementById("wform"); if(!f) return;
+  f.addEventListener("submit",e=>{ e.preventDefault();
+    const nombre=document.getElementById("wnombre").value.trim(), msg=document.getElementById("wmsg").value.trim();
+    if(!nombre||!msg) return;
+    const numero=(typeof CONTACTO!=="undefined"&&(CONTACTO.whatsapp2||CONTACTO.phone2))||CONTACTO.whatsapp;
+    window.open("https://wa.me/"+numero+"?text="+encodeURIComponent(`Hola Diana, soy ${nombre}. ${msg}`),"_blank","noopener"); });
+})();
 /* Abrir la sección o el video que venga en el enlace */
 (function(){
   const h=decodeURIComponent(location.hash.slice(1));
