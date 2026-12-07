@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>/* Siempre empezar arriba, salvo que el enlace traiga una sección (#) */if("scrollRestoration" in history)history.scrollRestoration="manual";if(!location.hash)window.scrollTo({top:0,left:0,behavior:"instant"});</script>
+<title>Dianas Films · Fotografía y Video</title>
+<meta name="description" content="Dianas Films, productora audiovisual en Nicaragua. Cobertura de eventos corporativos, comerciales, documentales, 15 años y contenido para redes.">
+<meta property="og:title" content="Carlos Alaniz · Fotografía y Video">
+<meta property="og:description" content="Fotógrafo y productor audiovisual en Nicaragua. Bodas, eventos, comerciales y contenido para redes.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://carlosalanizfotografia.com/">
+<meta property="og:image" content="https://carlosalanizfotografia.com/fotos/g/bts-2-19.jpg">
+<meta property="og:locale" content="es_NI">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carlos Alaniz · Fotografía y Video">
+<meta name="twitter:description" content="Fotógrafo y productor audiovisual en Nicaragua.">
+<meta name="twitter:image" content="https://carlosalanizfotografia.com/fotos/g/bts-2-19.jpg">
+<link rel="canonical" href="https://carlosalanizfotografia.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b0b0c; --bg2:#141416; --card:#1a1a1d; --line:#2a2a2e;
+  --text:#ececec; --muted:#9a9aa0; --accent:#e0a84f; --accent2:#c4452f;
+  --maxw:1240px;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;overscroll-behavior-x:none}
+body{overscroll-behavior-x:none;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+h1,h2,h3,.display{font-family:"Bebas Neue",Impact,sans-serif;font-weight:400;letter-spacing:.02em;line-height:.95}
+.eyebrow{font-size:.75rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent);font-weight:500}
+
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .3s,backdrop-filter .3s}
+nav.solid{background:rgba(11,11,12,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:block;line-height:0}
+.logo img{height:40px;width:auto}
+@media (max-width:860px){.logo img{height:30px}}
+.logo span{color:var(--accent)}
+.logo{display:flex;align-items:center;gap:10px}
+.links{display:flex;gap:28px;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase}
+.links a{opacity:.75;transition:opacity .2s}.links a:hover{opacity:1}
+.burger{display:none;background:none;border:0;color:var(--text);font-size:1.6rem;cursor:pointer}
+
+/* HERO */
+.hero{min-height:auto;display:block;position:relative;overflow:hidden;padding:110px 0 70px}
+.hero-bg{position:absolute;inset:0;background:
+  radial-gradient(ellipse at 70% 30%,rgba(224,168,79,.18),transparent 55%),
+  radial-gradient(ellipse at 15% 85%,rgba(196,69,47,.16),transparent 50%),var(--bg)}
+.hero-bg iframe{position:absolute;top:50%;left:50%;width:177.78vh;height:100vh;min-width:100%;min-height:56.25vw;transform:translate(-50%,-50%);border:0;opacity:.35;pointer-events:none}
+.hero-slides{position:relative;width:100%;height:min(50vh,520px);overflow:hidden;margin:0 0 40px}
+.hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;animation:heroFade 48s infinite}
+.hero-slides img{border:0;outline:0;box-shadow:none}
+.hero-slides img:nth-child(1){animation-delay:0s;object-position:30% 0%}.hero-slides img:nth-child(2){animation-delay:8s}.hero-slides img:nth-child(3){animation-delay:16s}
+.hero-slides img:nth-child(4){animation-delay:24s}.hero-slides img:nth-child(5){animation-delay:32s}.hero-slides img:nth-child(6){animation-delay:40s}
+@keyframes heroFade{0%{opacity:0}3%{opacity:1}16.67%{opacity:1}19.67%{opacity:0}100%{opacity:0}}
+.hero-slides img:nth-child(1){animation-name:heroFadeFirst}
+@keyframes heroFadeFirst{0%{opacity:1}16.67%{opacity:1}19.67%{opacity:0}97%{opacity:0}100%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.hero-slides img{animation:none}.hero-slides img:first-child{opacity:1}}
+.hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--bg) 5%,transparent 60%)}
+.grain{position:absolute;inset:0;opacity:.06;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero .wrap{position:relative;z-index:2;width:100%}
+@media (max-width:860px){.hero-slides{height:36vh;margin-bottom:28px}}
+.hero h1{font-size:clamp(3.6rem,13vw,11rem);margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p{max-width:560px;color:#cfcfd3;font-size:1.1rem}
+.cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border:1px solid var(--text);font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;transition:.25s}
+.btn:hover{background:var(--text);color:var(--bg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#111}
+.btn.primary:hover{background:transparent;color:var(--accent)}
+
+/* SECTIONS */
+section{padding:110px 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:44px;flex-wrap:wrap}
+.head h2{font-size:clamp(2.8rem,7vw,5.5rem);margin-top:8px}
+.head p{max-width:420px;color:var(--muted)}
+
+/* STATS */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{padding:34px 20px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{font-family:"Bebas Neue";font-size:3.2rem;font-weight:400;color:var(--accent);display:block;line-height:1}
+.stat span{font-size:.8rem;letter-spacing:.15em;text-transform:uppercase;color:var(--muted)}
+
+/* FILTERS */
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px}
+.filters button{background:none;border:1px solid var(--line);color:var(--muted);padding:9px 16px;font:500 .75rem Inter;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.2s}
+.filters button:hover{color:var(--text);border-color:#555}
+.filters button.on{background:var(--text);color:var(--bg);border-color:var(--text)}
+
+/* VIDEO GRID */
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.vcard{position:relative;aspect-ratio:16/9;overflow:hidden;cursor:pointer;background:var(--card);border:1px solid var(--line)}
+.vcard .ph{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:"Bebas Neue";font-size:2.4rem;color:#2c2c31;letter-spacing:.05em;text-align:center;padding:10px;background:linear-gradient(135deg,#1c1c20,#121214)}
+.vcard img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .6s,opacity .3s;opacity:.85}
+.vcard:hover img{transform:scale(1.06);opacity:1}
+.vcard .info{position:absolute;inset:auto 0 0 0;padding:16px;background:linear-gradient(to top,rgba(0,0,0,.92),transparent);z-index:2}
+.vcard .info small{color:var(--accent);font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500}
+.vcard .info h3{font-size:1.5rem;margin-top:4px}
+.vcard .play{position:absolute;top:14px;right:14px;width:42px;height:42px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:grid;place-items:center;z-index:2;transition:.25s;background:rgba(0,0,0,.3)}
+.vcard:hover .play{background:var(--accent);border-color:var(--accent);color:#111}
+.vcard .tag{position:absolute;top:14px;left:14px;z-index:2;font-size:.62rem;letter-spacing:.15em;padding:4px 8px;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.2);text-transform:uppercase}
+.more{text-align:center;margin-top:34px}
+.vsel{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:-10px 0 26px}
+.vsel label{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase}
+.vsel select{background:var(--card);color:var(--text);border:1px solid var(--line);padding:8px 30px 8px 12px;font:500 .8rem Inter;letter-spacing:.03em;text-transform:none;appearance:none;-webkit-appearance:none;border-radius:0;cursor:pointer;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 15px) 52%,calc(100% - 10px) 52%;background-size:5px 5px;background-repeat:no-repeat}
+.vsel small{color:var(--muted);font-size:.8rem;margin-left:auto}
+.vgrid.feat .vcard:first-child{grid-column:span 2;grid-row:span 2}
+.vgrid.feat .vcard:first-child .info h3{font-size:2.2rem}
+.vnone{color:var(--muted);grid-column:1/-1;padding:30px 0}
+.vgroup{grid-column:1/-1;display:flex;align-items:baseline;gap:12px;border-bottom:1px solid var(--line);padding:18px 0 8px;margin-top:6px}
+.vgroup:first-child{padding-top:0;margin-top:0}
+.vgroup b{font-family:"Bebas Neue",sans-serif;font-weight:400;font-size:1.7rem;letter-spacing:.04em;color:var(--accent)}
+.vgroup span{color:var(--muted);font-size:.72rem;letter-spacing:.18em;text-transform:uppercase}
+
+/* PHOTO GRID */
+.pgrid{columns:3 280px;column-gap:14px}
+.pgrid figure{break-inside:avoid;margin-bottom:14px;overflow:hidden;cursor:zoom-in;background:var(--card)}
+.pgrid img{width:100%;height:auto;transition:transform .6s}
+.pgrid figure:hover img{transform:scale(1.04)}
+.empty{border:1px dashed var(--line);padding:60px 24px;text-align:center;color:var(--muted)}
+.empty b{display:block;font-family:"Bebas Neue";font-size:2rem;color:var(--text);font-weight:400;margin-bottom:8px}
+
+/* SERVICES */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.svc{background:var(--bg);padding:34px 28px;position:relative;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;min-height:260px;isolation:isolate}
+.svc .bg{position:absolute;inset:0;z-index:-2;background-size:cover;background-position:center;opacity:.18;filter:grayscale(.6);transform:scale(1.02);transition:opacity .5s,transform 1.2s,filter .5s}
+.svc::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(10,10,10,.55),rgba(10,10,10,.92))}
+.svc:hover .bg,.svc:focus-visible .bg{opacity:.75;filter:none;transform:scale(1.1)}
+.svc:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.svc .acts{margin-top:auto;padding-top:22px;display:flex;gap:18px;flex-wrap:wrap;align-items:center}
+.svc .go{color:#fff;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;border-bottom:1px solid var(--accent);padding-bottom:4px;transition:color .3s}
+.svc:hover .go{color:var(--accent)}
+.svc .quote{color:var(--muted);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.svc .quote:hover{color:#25d366}
+@media (hover:none){.svc .bg{opacity:.4;filter:none}}
+.svc .n{font-family:"Bebas Neue";color:var(--accent);font-size:1.1rem;letter-spacing:.15em}
+.svc h3{font-size:2rem;margin:10px 0 10px}
+.svc p{color:var(--muted);font-size:.95rem}
+
+/* ABOUT */
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center}
+.portrait{aspect-ratio:4/5;background:linear-gradient(160deg,#25211b,#121214);border:1px solid var(--line);display:flex;align-items:flex-end;padding:24px;color:var(--muted);font-size:.85rem;position:relative;overflow:hidden}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.about h2{font-size:clamp(2.6rem,6vw,4.6rem);margin:10px 0 22px}
+.about p{color:#c9c9ce;margin-bottom:16px;font-size:1.05rem}
+
+/* CLIENTS */
+.clients{overflow:hidden;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:30px 0;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+.track{display:flex;gap:64px;width:max-content;animation:scroll 40s linear infinite}
+.track span{font-family:"Bebas Neue";font-size:2.4rem;color:#55555b;letter-spacing:.06em;white-space:nowrap}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+
+/* BTS */
+.bts{display:grid;grid-template-columns:repeat(9,1fr);gap:8px}
+.bts button{all:unset;cursor:zoom-in;aspect-ratio:1;overflow:hidden;background:var(--card);display:block}
+.bts button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.bts img{width:100%;height:100%;object-fit:cover;filter:grayscale(.35);transition:transform .6s,filter .4s}
+.bts button:hover img{transform:scale(1.06);filter:none}
+@media (max-width:860px){.bts{grid-template-columns:repeat(3,1fr)}}
+
+/* CONTACT */
+.contact{background:var(--bg2)}
+.cgrid{display:grid;grid-template-columns:1.1fr 1fr;gap:60px}
+.contact h2{font-size:clamp(3rem,8vw,6.5rem)}
+.clist{display:flex;flex-direction:column;gap:2px;margin-top:10px}
+.clist a{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid var(--line);font-size:1.1rem;transition:padding .25s,color .25s}
+.clist a:hover{padding-left:12px;color:var(--accent)}
+.clist a small{color:var(--muted);font-size:.72rem;letter-spacing:.2em;text-transform:uppercase}
+
+footer{padding:34px 0;color:var(--muted);font-size:.8rem;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+
+/* MODAL */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.94);z-index:100;display:none;align-items:center;justify-content:center;padding:20px;overscroll-behavior:contain}
+.modal .cap{touch-action:pan-y}
+.modal .frame:not(.photo),.modal .frame video{touch-action:pan-y pinch-zoom}
+html:has(.modal.open),body:has(.modal.open){overscroll-behavior:none}
+.modal.open{display:flex}
+.modal .box{width:min(1200px,100%);}
+/* Logo como marca de agua sobre los videos */
+.modal .frame img.wm{inset:auto;top:14px;right:14px;width:clamp(84px,15%,170px);height:auto;object-fit:contain;opacity:.28;pointer-events:none;z-index:2;filter:drop-shadow(0 1px 3px rgba(0,0,0,.7))}
+.modal .frame{position:relative;width:100%;aspect-ratio:16/9;background:#000}
+.modal .frame.photo{aspect-ratio:auto;height:min(78vh,62vw);touch-action:none;overflow:hidden;cursor:zoom-in}
+.modal .frame.photo img{transform-origin:50% 50%;will-change:transform;user-select:none;-webkit-user-drag:none}
+.modal .frame.photo.zoomed{cursor:grab}
+@media (max-width:860px){.modal .frame.photo{height:72vh}}
+.modal .nav{all:unset;position:absolute;top:50%;transform:translateY(-50%);z-index:3;cursor:pointer;color:#fff;font-size:2.6rem;line-height:1;padding:10px 18px 14px;background:rgba(255,255,255,.08);border-radius:50%}
+.modal .nav:hover{background:rgba(255,255,255,.18)}
+.modal .nav.prev{left:16px}.modal .nav.next{right:16px}
+.modal .nav[hidden]{display:none}
+.modal .count{color:var(--muted);font-size:.8rem;letter-spacing:.15em;white-space:nowrap;align-self:flex-end}
+@media (max-width:860px){.modal .nav{display:none}}
+.modal .frame.v{aspect-ratio:9/16;max-height:82vh;width:auto;margin:0 auto}
+.modal iframe,.modal .frame img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:contain}
+.modal .frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.modal .cap{display:flex;justify-content:space-between;margin-top:14px;gap:12px}
+.modal .cap h3{font-size:1.8rem}
+.modal .cap small{color:var(--accent);letter-spacing:.2em;text-transform:uppercase;font-size:.7rem}
+.close{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:2.2rem;cursor:pointer;line-height:1}
+
+.wa{position:fixed;right:20px;bottom:20px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.4);transition:transform .2s}
+.wa:hover{transform:scale(1.08)}
+
+.reveal{transform:translateY(18px);transition:transform .8s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .links{display:none;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:var(--bg);padding:24px 20px;gap:18px;border-bottom:1px solid var(--line)}
+  .links.open{display:flex}
+  .burger{display:block}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .about,.cgrid{grid-template-columns:1fr;gap:36px}
+  .services{grid-template-columns:1fr}
+  section{padding:64px 0}
+  /* filtros en una sola línea que se desliza con el dedo */
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin:0 -20px 22px;padding:0 20px 4px;scrollbar-width:none;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+  .filters::-webkit-scrollbar{display:none}
+  .filters button{flex:0 0 auto;padding:8px 13px;font-size:.68rem;scroll-snap-align:start}
+  /* videos en 2 columnas */
+  .vgrid{grid-template-columns:repeat(2,1fr);gap:8px}
+  .vcard .info{padding:9px 10px}
+  .vcard .info small{font-size:.55rem;letter-spacing:.12em}
+  .vcard .info h3{font-size:.98rem;line-height:1.1;margin-top:2px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .vcard .play{width:28px;height:28px;top:8px;right:8px}
+  .vcard .play svg{width:10px;height:10px}
+  .vcard .tag{top:8px;left:8px;font-size:.5rem;padding:3px 5px}
+  .vcard .ph{font-size:1.3rem}
+  .vgrid.feat .vcard:first-child{grid-row:auto}
+  .vgrid.feat .vcard:first-child .info h3{font-size:1.4rem}
+  .vsel{gap:10px;margin:-6px 0 20px}
+  .vsel label{flex:1 1 0;min-width:0}
+  .vsel select{width:100%;min-width:0}
+  .vsel small{flex-basis:100%;margin-left:0;font-size:.72rem}
+  /* fotos en 2 columnas */
+  .pgrid{columns:2;column-gap:8px}
+  .pgrid figure{margin-bottom:8px}
+  .more{margin-top:24px}
+  /* servicios más compactos */
+  .svc{min-height:0;padding:26px 22px}
+  .svc h3{font-size:1.7rem}
+  /* contacto: que el correo no choque con la etiqueta */
+  .clist a{font-size:.95rem;gap:12px;padding:18px 0}
+  .clist a span{min-width:0;overflow-wrap:anywhere}
+  .clist a small{flex:0 0 auto;font-size:.6rem}
+  footer{padding-bottom:96px}
+}
+@media (prefers-reduced-motion:reduce){.track{animation:none}.reveal{opacity:1;transform:none}}
+.share{display:inline-flex;align-items:center;gap:6px;background:none;border:1px solid var(--line);color:var(--muted);padding:8px 14px;font:500 .72rem Inter;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;text-decoration:none;margin:-8px 0 22px}
+.share:hover{color:var(--text);border-color:#555}
+.mshare{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.mshare .share{margin:0}
+.mshare[hidden]{display:none}
+@media (max-width:860px){
+  .modal{align-items:flex-start;overflow-y:auto;-webkit-overflow-scrolling:touch;padding:56px 14px 28px;background:#000}
+  .modal .box{width:100%}
+  .modal .frame.v{aspect-ratio:9/16;width:auto;height:min(72vh,calc((100vw - 28px) * 16 / 9));max-height:none;margin:0 auto}
+  .modal .cap{flex-direction:column;align-items:flex-start;gap:6px;margin-top:14px}
+  .modal .cap h3{font-size:1.3rem;line-height:1.15}
+  .mshare{margin-top:12px}
+}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.tcard{margin:0;border:1px solid var(--line);padding:26px}
+.tcard blockquote{margin:0 0 16px;font-size:1.02rem;line-height:1.6;color:var(--text)}
+.tcard figcaption b{display:block;font-weight:600}
+.tcard figcaption small{display:block;color:var(--muted);margin-top:3px}
+#testimonios[hidden]{display:none}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--text);color:var(--bg);padding:10px 18px;font:500 .8rem Inter;z-index:300;opacity:0;transition:opacity .25s;pointer-events:none}
+.toast.show{opacity:1}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="wrap">
+    <a href="#inicio" class="logo"><span class="brand-txt" style="font-family:'Bebas Neue',Impact,sans-serif;letter-spacing:.08em;font-size:1.4rem">DIANAS FILMS</span></a>
+    <button class="burger" aria-label="Menú" onclick="document.querySelector('.links').classList.toggle('open')">☰</button>
+    <div class="links" onclick="this.classList.remove('open')">
+      <a href="#video">Video</a>
+      <a href="#fotografia">Fotografía</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#detras">Detrás de cámaras</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="grain"></div>
+  <div class="wrap">
+    <div class="eyebrow">Fotografía · Video · Producción audiovisual · Nicaragua</div>
+    <h1>Historias que<br>se <em>sienten</em></h1>
+    <p>Llevo más de 20 años detrás de la cámara, persiguiendo la luz y los momentos que duran solo un segundo. Fotografío y filmo porque me emociona contar lo que se siente: una mirada, una risa, una historia que merece quedarse. Cada proyecto lo vivo con la misma pasión del primer día.</p>
+    <p>He trabajado con marcas de prestigio como Moutai, Holcim y Unilever, entre otras.</p>
+    <div class="cta">
+      <a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a>
+      <a href="#video" class="btn">Ver portafolio</a>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="stats reveal">
+    <div class="stat"><b id="statVideos">60+</b><span>Producciones</span></div>
+    <div class="stat"><b>20+</b><span>Marcas</span></div>
+    <div class="stat"><b>20+</b><span>Años de experiencia</span></div>
+    <div class="stat"><b>H + V</b><span>Formato web y redes</span></div>
+  </div>
+</div>
+
+<section id="video">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Portafolio</div><h2>Video</h2></div>
+      <p>Comerciales, coberturas corporativas, documentales y contenido para redes. Toca cualquier video para verlo.</p>
+    </div>
+    <div class="filters" id="vfilters"></div>
+    <div class="vsel">
+      <label><span>Marca</span><select id="vmarca"></select></label>
+      <label><span>Año</span><select id="vanio"></select></label>
+      <small id="vcount"></small>
+    </div>
+    <button class="share" id="vshare">Copiar enlace de esta sección</button>
+    <div class="vgrid" id="vgrid"></div>
+    <div class="more"><button class="btn" id="vmore">Ver más videos</button></div>
+  </div>
+</section>
+
+<section id="fotografia" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Portafolio</div><h2>Fotografía</h2></div>
+      <p>Retratos, bodas, niños y familia, aves y paisajes de Nicaragua: momentos que cuentan algo.</p>
+    </div>
+    <div class="filters" id="pfilters"></div>
+    <button class="share" id="pshare">Copiar enlace de esta sección</button>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="more"><button class="btn" id="pmore" onclick="pshown+=18;renderPhotos()">Ver más fotos</button></div>
+  </div>
+</section>
+
+<div class="clients"><div class="track" id="track"></div></div>
+
+<section id="servicios">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">Qué hago</div><h2>Servicios</h2></div>
+      <p>Desde la idea hasta la entrega final, en formato horizontal para web y vertical para redes.</p>
+    </div>
+    <div class="services">
+      <div class="svc reveal" data-cat="corporativo" tabindex="0" role="link"><div class="bg"></div><div class="n">01</div><h3>Eventos corporativos</h3><p>Cobertura de lanzamientos, activaciones, ferias y conferencias, con recap listo para redes.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+      <div class="svc reveal" data-cat="comercial" tabindex="0" role="link"><div class="bg"></div><div class="n">02</div><h3>Comerciales y marca</h3><p>Videos de producto, campañas y piezas publicitarias en 4K, con guion, rodaje y edición.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+      <div class="svc reveal" data-cat="redes" tabindex="0" role="link"><div class="bg"></div><div class="n">03</div><h3>Contenido para redes</h3><p>Reels y videos verticales mensuales para marcas, profesionales y negocios.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+      <div class="svc reveal" data-cat="social" tabindex="0" role="link"><div class="bg"></div><div class="n">04</div><h3>15 años y eventos sociales</h3><p>Highlights cinematográficos y fotografía de quinceañeras, cumpleaños y celebraciones.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+      <div class="svc reveal" data-cat="conciertos" tabindex="0" role="link"><div class="bg"></div><div class="n">05</div><h3>Conciertos y cultura</h3><p>Registro de presentaciones en vivo, academias y eventos culturales.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+      <div class="svc reveal" data-cat="documental" tabindex="0" role="link"><div class="bg"></div><div class="n">06</div><h3>Documental</h3><p>Historias reales con sensibilidad social, como la serie <i>La Luz de Diana</i>.</p><div class="acts"><span class="go">Ver trabajos →</span><a class="quote" href="#contacto" data-svc="1">Cotizar</a></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="sobre-mi" style="padding-top:0">
+  <div class="wrap about">
+    <div class="portrait reveal" id="portrait">[ Tu foto aquí ]</div>
+    <div class="reveal">
+      <div class="eyebrow">Sobre mí</div>
+      <h2>Carlos Alaniz</h2>
+      <p>Soy fotógrafo y productor audiovisual independiente con más de 20 años de experiencia en Nicaragua, y fundador de la productora <b>Dianas Films</b>. He trabajado con marcas como Moutai, Holcim, Pulse Media, Unilever, Dove y TRESemmé, cubriendo eventos, creando comerciales y produciendo contenido para redes.</p>
+      <p>Me apasionan el cine independiente y la fotografía de aves. De ahí nacen mis proyectos propios: el documental social <i>La Luz de Diana</i>, el motoblog <i>Alaniz Moto Trip</i> y las piezas experimentales de <i>Ruido Visual</i>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="detras" style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal">
+      <div><div class="eyebrow">En el set</div><h2>Detrás de cámaras</h2></div>
+      <p>Años filmando y fotografiando en eventos, estudios, campo, carretera y set de rodaje.</p>
+    </div>
+    <div class="bts" id="bts"></div>
+  </div>
+</section>
+
+<section id="testimonios" hidden style="padding-top:0">
+  <div class="wrap">
+    <div class="head reveal"><div><div class="eyebrow">Clientes</div><h2>Lo que dicen</h2></div></div>
+    <div class="tgrid" id="tgrid"></div>
+  </div>
+</section>
+
+<section class="contact" id="contacto">
+  <div class="wrap cgrid">
+    <div class="reveal">
+      <div class="eyebrow">Contacto</div>
+      <h2>¿Hacemos algo juntos?</h2>
+      <p style="color:var(--muted);max-width:420px;margin-top:18px">Cuéntanos de tu proyecto y te enviamos una cotización.</p>
+      <p style="margin-top:22px"><a class="btn" href="https://wa.me/50588039928?text=Hola%20Carlos%2C%20quiero%20dejarte%20un%20comentario%20sobre%20tu%20p%C3%A1gina." target="_blank" rel="noopener">Déjanos tu comentario</a></p>
+    </div>
+    <div class="clist reveal" id="clist"></div>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Carlos Alaniz · Fotografía y Video</span><span>Nicaragua</span></div></footer>
+
+<a class="wa" id="wa" href="#contacto" aria-label="WhatsApp"><svg width="28" height="28" viewBox="0 0 24 24" fill="#fff"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.3-.8-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4z"/></svg></a>
+
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()">
+  <button class="close" onclick="closeModal()" aria-label="Cerrar">×</button>
+  <button class="nav prev" id="mprev" onclick="stepAny(-1)" aria-label="Anterior" hidden>‹</button>
+  <button class="nav next" id="mnext" onclick="stepAny(1)" aria-label="Siguiente" hidden>›</button>
+  <div class="box">
+    <div class="frame" id="mframe"></div>
+    <div class="cap"><div><small id="mcat"></small><h3 id="mtitle"></h3></div><span class="count" id="mcount"></span></div>
+    <div class="mshare" id="mshare" hidden><a class="share" id="mwa" target="_blank" rel="noopener">Enviar por WhatsApp</a><button class="share" id="mcopy">Copiar enlace</button></div>
+  </div>
+</div>
+
+<script>
+/* ====== DATOS QUE CARLOS PUEDE EDITAR ====== */
+const TESTIMONIOS = [
+  // Agrega aquí testimonios reales. Ejemplo:
+  // { texto: "Trabajo profesional y puntual.", nombre: "Nombre Apellido", cargo: "Empresa o cargo" }
+];
+const TRACKING = {
+  metaPixel: "",   // ID del Píxel de Meta (solo números). Vacío = desactivado
+  ga4: "G-GQYM41H512"  // ID de Google Analytics 4. Vacío = desactivado
+};
+const CONTACTO = {
+  whatsapp: "50588039928",
+  email: "ventasdianafilms@gmail.com",
+  facebook: "",
+  instagram: "",
+  youtube: "",
+  tiktok: ""
+};
+const HOJA_TITULOS = ""; // desactivado: Carlos prefiere que Claude edite todo desde el chat
+const HERO_VIDEO = "";     // id de Drive de un video para el fondo del inicio (opcional)
+const RETRATO = "fotos/g/bts-2-19.jpg";  // tu foto para "Sobre mí"
+const DETRAS = [];
+
+const CATEGORIAS = {
+  corporativo:"Eventos corporativos", comercial:"Comerciales y marca", redes:"Contenido para redes",
+  social:"15 años y sociales", conciertos:"Conciertos y cultura", documental:"Documental", propios:"Proyectos propios"
+};
+const VIDEOS = [{"id": "1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu", "cat": "corporativo", "client": "TRESemmé", "title": "Erick Bendaña", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu.mp4"}, {"id": "18bVaM0bcvdYP2uS3IAYlhPb-j1Ae1e8i", "cat": "corporativo", "client": "Seytu", "title": "Masterclass", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/18bVaM0bcvdYP2uS3IAYlhPb-j1Ae1e8i.mp4"}, {"id": "1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2", "cat": "corporativo", "client": "Holcim", "title": "Expo Construir Crowne Plaza", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2.mp4"}, {"id": "1KSZ0blo8PJJ8kcg7vQ2T4iW56KXEDRgj", "cat": "corporativo", "client": "Plaza Natura", "title": "Cobertura Festival Chocoart", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1KSZ0blo8PJJ8kcg7vQ2T4iW56KXEDRgj.mp4"}, {"id": "1fYap7uRR5zSLnIAWC8lEOgkv6lRGi4Qg", "cat": "corporativo", "client": "Pulse Media", "title": "Ebenezer Tola", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1fYap7uRR5zSLnIAWC8lEOgkv6lRGi4Qg.mp4"}, {"id": "1W0lTUYUwAjras_hBsFDy0iC6f6OB3pGn", "cat": "corporativo", "client": "Moutai", "title": "Moutai Redes Sociales", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/moutai-lanzamiento-v.mp4"}, {"id": "16UUNKKzzCexKp2Pa68nE3aywfXekIyXi", "cat": "corporativo", "client": "Pulse Media", "title": "Expo Ferre", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/16UUNKKzzCexKp2Pa68nE3aywfXekIyXi.mp4"}, {"id": "1n8MXhbFiESB-wwZqFuKIL_3mmHUWYG5B", "cat": "corporativo", "client": "Pulse Media", "title": "Día Rojo Chontales", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1n8MXhbFiESB-wwZqFuKIL_3mmHUWYG5B.mp4"}, {"id": "1DRPMVSGC9zJA4yE62zmfTBjzIVDjOxnG", "cat": "corporativo", "client": "Holcim", "title": "Diplomas Lean In Girls Nicaphoto", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1DRPMVSGC9zJA4yE62zmfTBjzIVDjOxnG.mp4"}, {"id": "1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y", "cat": "corporativo", "client": "Holcim", "title": "Ruta del Albañil Managua Nov", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y.mp4"}, {"id": "holcim-seguridad-v05", "cat": "corporativo", "client": "Holcim", "title": "Seguridad animado", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/holcim-seguridad-v05.mp4"}, {"id": "holcim-rmx-v4", "cat": "corporativo", "client": "Holcim", "title": "RMX subtitulado", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/holcim-rmx-v4.mp4"}, {"id": "131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe", "cat": "corporativo", "client": "Moutai", "title": "Moutai Lanzamiento Oficial Nicaragua", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe.mp4"}, {"id": "1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD", "cat": "corporativo", "client": "Moutai", "title": "Moutai Recap Olof Palme", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD.mp4"}, {"id": "1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD", "cat": "corporativo", "client": "Unilever", "title": "Kickoff", "year": "2025", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD.mp4"}, {"id": "1hjATwdJ39pK45VCF0u4N0Il4_l9V-IWj", "cat": "corporativo", "client": "Axe y TRESemmé", "title": "Evento Expo Ivette", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1hjATwdJ39pK45VCF0u4N0Il4_l9V-IWj.mp4"}, {"id": "133rzRgGwhA0oVqXuUQlrZEByuehkWgQW", "cat": "corporativo", "client": "Xedex", "title": "Activación", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/133rzRgGwhA0oVqXuUQlrZEByuehkWgQW.mp4"}, {"id": "19Wi7gCd6SI85DV9_i6owzZFD-uQuy8ne", "cat": "corporativo", "client": "Sedal", "title": "Activación Septiembre", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/19Wi7gCd6SI85DV9_i6owzZFD-uQuy8ne.mp4"}, {"id": "1t-ja4bBu4CE3Tzp8IQIYhnvfd27KDKuO", "cat": "corporativo", "client": "TRESemmé", "title": "Erick Bendaña", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1t-ja4bBu4CE3Tzp8IQIYhnvfd27KDKuO.mp4"}, {"id": "1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh", "cat": "comercial", "client": "Tendencia Telecomunicaciones", "title": "Todo Puede Pasar", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh.mp4"}, {"id": "1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K", "cat": "comercial", "client": "Mordor", "title": "Aniversario", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K.mp4"}, {"id": "1JmOSGpQMZjdV2BOLWKdc5fS7d-qbApfA", "cat": "comercial", "client": "Plaza Natura", "title": "Reel Chocoart", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1JmOSGpQMZjdV2BOLWKdc5fS7d-qbApfA.mp4"}, {"id": "1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4", "cat": "comercial", "client": "Mordor", "title": "Cromart", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4.mp4"}, {"id": "1hkVD3c0Bbbqth-NoWZuemB82ojVuFMj_", "cat": "comercial", "client": "Tendencia Telecomunicaciones", "title": "Doña Martha", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1hkVD3c0Bbbqth-NoWZuemB82ojVuFMj_.mp4"}, {"id": "1nfOp2rAJbG_ga4ypNXbkm2Wlu2IaZW6l", "cat": "comercial", "client": "Kreativos", "title": "Reel Don Mario", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1nfOp2rAJbG_ga4ypNXbkm2Wlu2IaZW6l.mp4"}, {"id": "1ddyltacT50_bgoqmGWJKZEZzrwbsFyDQ", "cat": "comercial", "client": "Wapas", "title": "Biotopos", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1ddyltacT50_bgoqmGWJKZEZzrwbsFyDQ.mp4"}, {"id": "13hFFpcubB6bHCvis_tXm7Zlv4wDRRewX", "cat": "comercial", "client": "Tendencia Telecomunicaciones", "title": "Campaña Todo Puede Pasar - INISER", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/13hFFpcubB6bHCvis_tXm7Zlv4wDRRewX.mp4"}, {"id": "1j1NxpE9SBEKMpro8VE6K2DkDh-ROUXku", "cat": "comercial", "client": "Bansbach", "title": "Reel", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1j1NxpE9SBEKMpro8VE6K2DkDh-ROUXku.mp4"}, {"id": "1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T", "cat": "comercial", "client": "Gustazo", "title": "Gustazo Chilate", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T.mp4"}, {"id": "1zG48hW7ALR23tYKftyN1xcDbo_EDMXmh", "cat": "comercial", "client": "Gustazo", "title": "Industrial", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1zG48hW7ALR23tYKftyN1xcDbo_EDMXmh.mp4"}, {"id": "1bGgMmAAUPh8dTRtXvijb_-ZZ2TQ3lhsw", "cat": "comercial", "client": "Bienes Raíces", "title": "Casa Edificio Escala", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1bGgMmAAUPh8dTRtXvijb_-ZZ2TQ3lhsw.mp4"}, {"id": "1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY", "cat": "comercial", "client": "Dove", "title": "Nutri Reto", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY.mp4"}, {"id": "18MZx7867yd-d9ljFyKZu8GA3ivqm_gqN", "cat": "comercial", "client": "Dove", "title": "Nutri Reto Reel", "year": "2024", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/18MZx7867yd-d9ljFyKZu8GA3ivqm_gqN.mp4"}, {"id": "1Mkc5nbbp7kJ6jydLQjgJyk7Rh2H5q053", "cat": "comercial", "client": "Gustazo", "title": "Tutorial Ivania", "year": "", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1Mkc5nbbp7kJ6jydLQjgJyk7Rh2H5q053.mp4"}, {"id": "1_CGPp4CCB7-vFHGxYY4Qr30XbY72j0tm", "cat": "comercial", "client": "Gustazo", "title": "Producto Semilla de Jícaro", "year": "", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1_CGPp4CCB7-vFHGxYY4Qr30XbY72j0tm.mp4"}, {"id": "1ZwYL1CIi0eOc-fJOc4QylCMjH9v2PlnQ", "cat": "comercial", "client": "Gustazo", "title": "Producto Cacao", "year": "", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1ZwYL1CIi0eOc-fJOc4QylCMjH9v2PlnQ.mp4"}, {"id": "1E3hsH6MwjfndQMuYCLtmZ4XW6AziVfBn", "cat": "comercial", "client": "Gustazo", "title": "Producto Pinolillo", "year": "", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1E3hsH6MwjfndQMuYCLtmZ4XW6AziVfBn.mp4"}, {"id": "1JRG-FxEKqJbbcw8M1GJ0Kqx18VlzAD1q", "cat": "comercial", "client": "Gustazo", "title": "Producto Policereal", "year": "", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/1JRG-FxEKqJbbcw8M1GJ0Kqx18VlzAD1q.mp4"}, {"id": "1dR6jM2p_M7idCNieiPlzFa5x8Wuj4rcg", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 01 Oct", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1dR6jM2p_M7idCNieiPlzFa5x8Wuj4rcg.mp4"}, {"id": "1rieqISl7l4Cv0QELH8vUYy0zQRTr4pm6", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 02 Oct", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1rieqISl7l4Cv0QELH8vUYy0zQRTr4pm6.mp4"}, {"id": "1t0YzLVyGRNrpGCxF1orPoGJ57sb6FjIV", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 03 Oct", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1t0YzLVyGRNrpGCxF1orPoGJ57sb6FjIV.mp4"}, {"id": "1A-pDESdDUUImcWN0LgLrNTkB1SeSbq9U", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 01 Nov", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/1A-pDESdDUUImcWN0LgLrNTkB1SeSbq9U.mp4"}, {"id": "02-reel-dr-matus-nov", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 02 Nov", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/02-reel-dr-matus-nov.mp4"}, {"id": "03-reel-dr-matus-nov", "cat": "redes", "client": "SIMO", "title": "Dr. Matus · Reel 03 Nov", "year": "2026", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/03-reel-dr-matus-nov.mp4"}, {"id": "luz-pico-garza", "cat": "redes", "client": "La Luz de Diana", "title": "Pico de Garza", "year": "2024", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/la-luz-pico-garza.mp4"}, {"id": "luz-fer-halloween", "cat": "redes", "client": "La Luz de Diana", "title": "Fer Halloween", "year": "2024", "o": "V", "local": "https://carlosalanizfotografia.com/videos/web/la-luz-fer-halloween.mp4"}, {"id": "luz-ponderosa-h", "cat": "redes", "client": "La Luz de Diana", "title": "Ponderosa", "year": "2026", "o": "H", "local": "https://carlosalanizfotografia.com/videos/web/la-luz-ponderosa-h.mp4"}];
+
+/* Fotos: agrega objetos { src:"fotos/archivo.jpg", cat:"Retratos", title:"..." } */
+const FOTOS = [];
+
+const CLIENTES = ["Moutai","Holcim","Pulse Media","Unilever","Dove","TRESemmé","Sedal","Axe","Seytu","FitStudio","Gustazo","Plaza Natura","Tendencia Telecomunicaciones","Bansbach","Savile","Xedex","Wapas","Kreativos","Mordor","SIMO","La Luz de Diana"];
+
+/* ====== LÓGICA ====== */
+const $=s=>document.querySelector(s);
+const THUMBS={"1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu": "https://carlosalanizfotografia.com/img/thumbs/1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu.jpg", "18bVaM0bcvdYP2uS3IAYlhPb-j1Ae1e8i": "https://carlosalanizfotografia.com/img/thumbs/18bVaM0bcvdYP2uS3IAYlhPb-j1Ae1e8i.jpg", "1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2": "https://carlosalanizfotografia.com/img/thumbs/1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2.jpg", "1KSZ0blo8PJJ8kcg7vQ2T4iW56KXEDRgj": "https://carlosalanizfotografia.com/img/thumbs/1KSZ0blo8PJJ8kcg7vQ2T4iW56KXEDRgj.jpg", "1fYap7uRR5zSLnIAWC8lEOgkv6lRGi4Qg": "https://carlosalanizfotografia.com/img/thumbs/1fYap7uRR5zSLnIAWC8lEOgkv6lRGi4Qg.jpg", "16UUNKKzzCexKp2Pa68nE3aywfXekIyXi": "https://carlosalanizfotografia.com/img/thumbs/16UUNKKzzCexKp2Pa68nE3aywfXekIyXi.jpg", "1n8MXhbFiESB-wwZqFuKIL_3mmHUWYG5B": "https://carlosalanizfotografia.com/img/thumbs/1n8MXhbFiESB-wwZqFuKIL_3mmHUWYG5B.jpg", "1DRPMVSGC9zJA4yE62zmfTBjzIVDjOxnG": "https://carlosalanizfotografia.com/img/thumbs/1DRPMVSGC9zJA4yE62zmfTBjzIVDjOxnG.jpg", "1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y": "https://carlosalanizfotografia.com/img/thumbs/1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y.jpg", "131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe": "https://carlosalanizfotografia.com/img/thumbs/131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe.jpg", "1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD": "https://carlosalanizfotografia.com/img/thumbs/1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD.jpg", "1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD": "https://carlosalanizfotografia.com/img/thumbs/1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD.jpg", "1hjATwdJ39pK45VCF0u4N0Il4_l9V-IWj": "https://carlosalanizfotografia.com/img/thumbs/1hjATwdJ39pK45VCF0u4N0Il4_l9V-IWj.jpg", "133rzRgGwhA0oVqXuUQlrZEByuehkWgQW": "https://carlosalanizfotografia.com/img/thumbs/133rzRgGwhA0oVqXuUQlrZEByuehkWgQW.jpg", "19Wi7gCd6SI85DV9_i6owzZFD-uQuy8ne": "https://carlosalanizfotografia.com/img/thumbs/19Wi7gCd6SI85DV9_i6owzZFD-uQuy8ne.jpg", "1t-ja4bBu4CE3Tzp8IQIYhnvfd27KDKuO": "https://carlosalanizfotografia.com/img/thumbs/1t-ja4bBu4CE3Tzp8IQIYhnvfd27KDKuO.jpg", "1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh": "https://carlosalanizfotografia.com/img/thumbs/1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh.jpg", "1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K": "https://carlosalanizfotografia.com/img/thumbs/1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K.jpg", "1JmOSGpQMZjdV2BOLWKdc5fS7d-qbApfA": "https://carlosalanizfotografia.com/img/thumbs/1JmOSGpQMZjdV2BOLWKdc5fS7d-qbApfA.jpg", "1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4": "https://carlosalanizfotografia.com/img/thumbs/1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4.jpg", "1hkVD3c0Bbbqth-NoWZuemB82ojVuFMj_": "https://carlosalanizfotografia.com/img/thumbs/1hkVD3c0Bbbqth-NoWZuemB82ojVuFMj_.jpg", "1nfOp2rAJbG_ga4ypNXbkm2Wlu2IaZW6l": "https://carlosalanizfotografia.com/img/thumbs/1nfOp2rAJbG_ga4ypNXbkm2Wlu2IaZW6l.jpg", "1ddyltacT50_bgoqmGWJKZEZzrwbsFyDQ": "https://carlosalanizfotografia.com/img/thumbs/1ddyltacT50_bgoqmGWJKZEZzrwbsFyDQ.jpg", "13hFFpcubB6bHCvis_tXm7Zlv4wDRRewX": "https://carlosalanizfotografia.com/img/thumbs/13hFFpcubB6bHCvis_tXm7Zlv4wDRRewX.jpg", "1j1NxpE9SBEKMpro8VE6K2DkDh-ROUXku": "https://carlosalanizfotografia.com/img/thumbs/1j1NxpE9SBEKMpro8VE6K2DkDh-ROUXku.jpg", "1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T": "https://carlosalanizfotografia.com/img/thumbs/1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T.jpg", "1zG48hW7ALR23tYKftyN1xcDbo_EDMXmh": "https://carlosalanizfotografia.com/img/thumbs/1zG48hW7ALR23tYKftyN1xcDbo_EDMXmh.jpg", "1bGgMmAAUPh8dTRtXvijb_-ZZ2TQ3lhsw": "https://carlosalanizfotografia.com/img/thumbs/1bGgMmAAUPh8dTRtXvijb_-ZZ2TQ3lhsw.jpg", "1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY": "https://carlosalanizfotografia.com/img/thumbs/1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY.jpg", "18MZx7867yd-d9ljFyKZu8GA3ivqm_gqN": "https://carlosalanizfotografia.com/img/thumbs/18MZx7867yd-d9ljFyKZu8GA3ivqm_gqN.jpg", "1Mkc5nbbp7kJ6jydLQjgJyk7Rh2H5q053": "https://carlosalanizfotografia.com/img/thumbs/1Mkc5nbbp7kJ6jydLQjgJyk7Rh2H5q053.jpg", "1_CGPp4CCB7-vFHGxYY4Qr30XbY72j0tm": "https://carlosalanizfotografia.com/img/thumbs/1_CGPp4CCB7-vFHGxYY4Qr30XbY72j0tm.jpg", "1ZwYL1CIi0eOc-fJOc4QylCMjH9v2PlnQ": "https://carlosalanizfotografia.com/img/thumbs/1ZwYL1CIi0eOc-fJOc4QylCMjH9v2PlnQ.jpg", "1E3hsH6MwjfndQMuYCLtmZ4XW6AziVfBn": "https://carlosalanizfotografia.com/img/thumbs/1E3hsH6MwjfndQMuYCLtmZ4XW6AziVfBn.jpg", "1JRG-FxEKqJbbcw8M1GJ0Kqx18VlzAD1q": "https://carlosalanizfotografia.com/img/thumbs/1JRG-FxEKqJbbcw8M1GJ0Kqx18VlzAD1q.jpg", "1dR6jM2p_M7idCNieiPlzFa5x8Wuj4rcg": "https://carlosalanizfotografia.com/img/thumbs/1dR6jM2p_M7idCNieiPlzFa5x8Wuj4rcg.jpg", "1A-pDESdDUUImcWN0LgLrNTkB1SeSbq9U": "https://carlosalanizfotografia.com/img/thumbs/1A-pDESdDUUImcWN0LgLrNTkB1SeSbq9U.jpg", "1t0YzLVyGRNrpGCxF1orPoGJ57sb6FjIV": "https://carlosalanizfotografia.com/img/thumbs/1t0YzLVyGRNrpGCxF1orPoGJ57sb6FjIV.jpg", "1rieqISl7l4Cv0QELH8vUYy0zQRTr4pm6": "https://carlosalanizfotografia.com/img/thumbs/1rieqISl7l4Cv0QELH8vUYy0zQRTr4pm6.jpg", "1KiawA1WdK5ojMwp9KCN4o_XuVwh-16m5": "https://carlosalanizfotografia.com/img/thumbs/1KiawA1WdK5ojMwp9KCN4o_XuVwh-16m5.jpg", "1WZRFBWMNLlzONmZBkJiNAHKU5msj5vYg": "https://carlosalanizfotografia.com/img/thumbs/1WZRFBWMNLlzONmZBkJiNAHKU5msj5vYg.jpg", "1tTzjmTnf1bKDmah0diX49XPeY5whkfZp": "https://carlosalanizfotografia.com/img/thumbs/1tTzjmTnf1bKDmah0diX49XPeY5whkfZp.jpg", "1NDw4qkXwgI8KIXnl76Bw9qxiQDC0qDOM": "https://carlosalanizfotografia.com/img/thumbs/1NDw4qkXwgI8KIXnl76Bw9qxiQDC0qDOM.jpg", "1W0lTUYUwAjras_hBsFDy0iC6f6OB3pGn": "https://carlosalanizfotografia.com/img/thumbs/1W0lTUYUwAjras_hBsFDy0iC6f6OB3pGn.jpg", "02-reel-dr-matus-nov": "https://carlosalanizfotografia.com/img/thumbs/02-reel-dr-matus-nov.jpg", "03-reel-dr-matus-nov": "https://carlosalanizfotografia.com/img/thumbs/03-reel-dr-matus-nov.jpg", "luz-pico-garza": "https://carlosalanizfotografia.com/img/thumbs/luz-pico-garza.jpg", "luz-fer-halloween": "https://carlosalanizfotografia.com/img/thumbs/luz-fer-halloween.jpg", "luz-ponderosa-h": "https://carlosalanizfotografia.com/img/thumbs/luz-ponderosa-h.jpg", "holcim-seguridad-v05": "https://carlosalanizfotografia.com/img/thumbs/holcim-seguridad-v05.jpg", "holcim-rmx-v4": "https://carlosalanizfotografia.com/img/thumbs/holcim-rmx-v4.jpg"}; // miniaturas propias (una por video); si una no se ve bien, se cambia aquí // miniaturas a mano (si una no se ve bien, se cambia aquí)
+const thumb=id=>THUMBS[id]||`img/thumbs/${id}.jpg`; // si un video no está en la lista, usa img/thumbs/<id>.jpg
+let vcat="destacados", vmarca="", vanio="", shown=12;
+function renderVFilters(){
+  const cats=["destacados","todos",...Object.keys(CATEGORIAS).filter(c=>VIDEOS.some(v=>v.cat===c))];
+  const label=c=>c==="destacados"?"★ Destacados":c==="todos"?"Todos":CATEGORIAS[c];
+  $("#vfilters").innerHTML=cats.map(c=>`<button class="${c===vcat?'on':''}" data-c="${c}">${label(c)}</button>`).join("");
+  $("#vfilters").querySelectorAll("button").forEach(b=>b.onclick=()=>{vcat=b.dataset.c;if(vcat==="destacados"){vmarca="";vanio="";}shown=12;renderVFilters();renderVideos()});
+  const base=VIDEOS.filter(v=>vcat==="destacados"||vcat==="todos"||v.cat===vcat);
+  const marcas=[...new Set(base.filter(v=>!vanio||v.year===vanio).map(v=>v.client).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"es"));
+  const anios=[...new Set(base.filter(v=>!vmarca||v.client===vmarca).map(v=>v.year).filter(Boolean))].sort().reverse();
+  if(vmarca&&!marcas.includes(vmarca)) vmarca=""; if(vanio&&!anios.includes(vanio)) vanio="";
+  $("#vmarca").innerHTML=`<option value="">Todas</option>`+marcas.map(m=>`<option ${m===vmarca?"selected":""}>${m}</option>`).join("");
+  $("#vanio").innerHTML=`<option value="">Todos</option>`+anios.map(a=>`<option ${a===vanio?"selected":""}>${a}</option>`).join("");
+}
+$("#vmarca").onchange=e=>{vmarca=e.target.value;if(vcat==="destacados")vcat="todos";shown=12;renderVFilters();renderVideos()};
+$("#vanio").onchange=e=>{vanio=e.target.value;if(vcat==="destacados")vcat="todos";shown=12;renderVFilters();renderVideos()};
+function vlist(){
+  if(vcat==="destacados") return DESTACADOS.map(id=>VIDEOS.find(v=>v.id===id)).filter(Boolean);
+  return VIDEOS.filter(v=>(vcat==="todos"||v.cat===vcat)&&(!vmarca||v.client===vmarca)&&(!vanio||v.year===vanio));
+}
+function renderVideos(){
+  const list=vlist(), feat=vcat==="destacados";
+  $("#vgrid").classList.toggle("feat",feat);
+  $("#vcount").textContent=feat?"Una selección de mis trabajos favoritos":list.length+(list.length===1?" video":" videos");
+  const grp=vcat==="redes"&&!vmarca; let prev=null;
+  if(grp){ const first=c=>list.findIndex(x=>x.client===c); list.sort((a,b)=>first(a.client)-first(b.client)); }
+  const head=v=>{ if(!grp||v.client===prev) return ""; prev=v.client; const n=list.filter(x=>x.client===v.client).length; return `<div class="vgroup"><b>${v.client}</b><span>${n} ${n===1?"video":"videos"}</span></div>`; };
+  $("#vgrid").innerHTML=list.length?list.slice(0,feat?99:shown).map((v,i)=>head(v)+`
+    <div class="vcard" data-i="${VIDEOS.indexOf(v)}">
+      <div class="ph">${v.client}</div>
+      <img loading="lazy" src="${thumb(v.id)}" alt="${v.client} - ${v.title}" onerror="this.remove()">
+      ${v.o==='V'?'<span class="tag">Vertical</span>':''}
+      <span class="play">▶</span>
+      <div class="info"><small>${v.client}${v.year?' · '+v.year:''}</small><h3>${v.title}</h3></div>
+    </div>`).join(""):`<p class="vnone">No hay videos con esos filtros.</p>`;
+  $("#vgrid").querySelectorAll(".vcard").forEach(c=>c.onclick=()=>openVideo(VIDEOS[c.dataset.i]));
+  $("#vmore").style.display=!feat&&list.length>shown?"":"none";
+}
+$("#vmore").onclick=()=>{shown+=12;renderVideos()};
+
+let plist=[], pidx=0;
+function openVideo(v){
+  plist=[]; $("#mprev").hidden=$("#mnext").hidden=true; $("#mcount").textContent="";
+  const f=$("#mframe"); f.className="frame"+(v.o==='V'?' v':'');
+  f.innerHTML=v.local?`<video src="${v.local}#t=0.1" controls playsinline preload="metadata"></video>`:`<iframe src="https://drive.google.com/file/d/${v.id}/preview" allow="autoplay; fullscreen" allowfullscreen></iframe>`;
+  $("#mcat").textContent=v.client+(v.year?" · "+v.year:""); $("#mtitle").textContent=v.title;
+  $("#modal").classList.add("open"); document.body.style.overflow="hidden";
+}
+function openPhoto(list,i){
+  plist=list; pidx=(i+list.length)%list.length; const p=list[pidx];
+  const f=$("#mframe"); f.className="frame photo"; f.innerHTML=`<img src="${p.full||p.src}" alt="${p.title||''}" draggable="false">`; resetZ();
+  $("#mcat").textContent=p.cat||""; $("#mtitle").textContent=p.title||"";
+  const many=list.length>1; $("#mprev").hidden=$("#mnext").hidden=!many;
+  $("#mcount").textContent=many?(pidx+1)+" / "+list.length:"";
+  if(many){ [1,-1].forEach(d=>{const n=list[(pidx+d+list.length)%list.length]; new Image().src=n.full||n.src;}); }
+  $("#modal").classList.add("open"); document.body.style.overflow="hidden";
+}
+function stepPhoto(d){ if(plist.length>1) openPhoto(plist,pidx+d); }
+let z={s:1,x:0,y:0}, pts=new Map(), mode=null, sx=0, sy=0, bx=0, by=0, bs=1, d0=0, dx=0, tapT=0;
+function zImg(){ return document.querySelector("#mframe img"); }
+function applyZ(anim){ const im=zImg(); if(!im) return; im.style.transition=anim?"transform .25s ease":"none";
+  im.style.transform=`translate(${z.x}px,${z.y}px) scale(${z.s})`; $("#mframe").classList.toggle("zoomed", z.s>1.01); }
+function resetZ(){ z={s:1,x:0,y:0}; applyZ(false); }
+function clampZ(){ const f=$("#mframe"); const mx=(z.s-1)*f.clientWidth/2, my=(z.s-1)*f.clientHeight/2;
+  z.x=Math.max(-mx,Math.min(mx,z.x)); z.y=Math.max(-my,Math.min(my,z.y)); }
+function pDist(){ const a=[...pts.values()]; return Math.hypot(a[0].x-a[1].x, a[0].y-a[1].y); }
+(function(){ const f=$("#mframe");
+  f.addEventListener("pointerdown",e=>{ if(!plist.length || !f.classList.contains("photo")) return;
+    f.setPointerCapture(e.pointerId); pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(pts.size===1){ mode=z.s>1.01?"pan":"swipe"; sx=e.clientX; sy=e.clientY; bx=z.x; by=z.y; dx=0; }
+    else if(pts.size===2){ mode="pinch"; d0=pDist(); bs=z.s; }
+  });
+  f.addEventListener("pointermove",e=>{ if(!pts.has(e.pointerId)) return; pts.set(e.pointerId,{x:e.clientX,y:e.clientY});
+    if(mode==="pinch" && pts.size===2){ z.s=Math.max(1,Math.min(4,bs*pDist()/d0)); clampZ(); applyZ(false); }
+    else if(mode==="pan"){ z.x=bx+(e.clientX-sx); z.y=by+(e.clientY-sy); clampZ(); applyZ(false); }
+    else if(mode==="swipe"){ dx=e.clientX-sx; const im=zImg(); if(im){ im.style.transition="none"; im.style.transform=`translateX(${dx}px)`; } }
+  });
+  const up=e=>{ if(!pts.has(e.pointerId)) return; const was=pts.size; pts.delete(e.pointerId);
+    if(pts.size>0){ if(mode==="pinch"){ sx=[...pts.values()][0].x; sy=[...pts.values()][0].y; bx=z.x; by=z.y; mode=z.s>1.01?"pan":null; } return; }
+    const moved=Math.hypot(e.clientX-sx,e.clientY-sy);
+    if(mode==="swipe"){ if(Math.abs(dx)>60){ stepPhoto(dx<0?1:-1); } else applyZ(true); }
+    else if(mode==="pinch"){ if(z.s<1.05){ resetZ(); } else applyZ(true); }
+    else if(mode==="pan"){ clampZ(); applyZ(true); }
+    if(was===1 && moved<10 && e.type==="pointerup"){ const now=Date.now(); if(now-tapT<300){ z = z.s>1.01 ? {s:1,x:0,y:0} : {s:2.5,x:0,y:0}; applyZ(true); tapT=0; } else tapT=now; }
+    mode=null;
+  };
+  f.addEventListener("pointerup",up); f.addEventListener("pointercancel",up);
+  f.addEventListener("wheel",e=>{ if(!plist.length || !f.classList.contains("photo")) return; e.preventDefault();
+    z.s=Math.max(1,Math.min(4,z.s*(e.deltaY<0?1.15:0.87))); if(z.s<=1.01){ z.x=0; z.y=0; } clampZ(); applyZ(false); },{passive:false});
+})();
+function closeModal(){ plist=[]; $("#modal").classList.remove("open"); $("#mframe").innerHTML=""; document.body.style.overflow=""; }
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeModal(); if(!$("#modal").classList.contains("open"))return; if(e.target.tagName==="VIDEO")return; if(e.key==="ArrowRight")stepAny(1); if(e.key==="ArrowLeft")stepAny(-1);});
+
+let pcat="Todas", pboda="Todas", pshown=18;
+function renderPhotos(){
+  if(!FOTOS.length){ $("#pmore").style.display="none"; $("#pgrid").outerHTML=`<div class="empty"><b>Galería en preparación</b>Pronto vas a ver aquí una selección de mis mejores fotografías.</div>`; return; }
+  const ORD=["Retratos","Bodas","Niños y familia","Aves","Naturaleza","Eventos y moda","Producto","Arquitectura"];
+  const cats=["Todas",...[...new Set(FOTOS.map(p=>p.cat).filter(Boolean))].sort((a,b)=>(ORD.indexOf(a)+99)%99-(ORD.indexOf(b)+99)%99)];
+  $("#pfilters").innerHTML=cats.length>2?cats.map(c=>`<button class="${c===pcat?'on':''}" data-c="${c}">${c}</button>`).join(""):"";
+  $("#pfilters").querySelectorAll("button").forEach(b=>b.onclick=()=>{pcat=b.dataset.c;pboda="Todas";pshown=18;renderPhotos()});
+  let sub=document.getElementById("pbodas");
+  if(pcat==="Bodas"){
+    const parejas=[...new Set(FOTOS.filter(p=>p.cat==="Bodas"&&/^Boda /.test(p.title)).map(p=>p.title))];
+    if(!sub){ sub=document.createElement("div"); sub.id="pbodas"; sub.className="vsel"; $("#pfilters").after(sub); }
+    sub.innerHTML=`<label><span>Pareja</span><select>${["Todas",...parejas].map(t=>`<option value="${t}" ${t===pboda?'selected':''}>${t==="Todas"?"Todas las parejas":t.replace(/^Boda /,"")}</option>`).join("")}</select></label>`;
+    sub.querySelector("select").onchange=e=>{pboda=e.target.value;pshown=18;renderPhotos()};
+  } else { pboda="Todas"; if(sub) sub.remove(); }
+  const list=FOTOS.filter(p=>(pcat==="Todas"||p.cat===pcat)&&(pboda==="Todas"||p.title===pboda));
+  $("#pmore").style.display=list.length>pshown?"":"none";
+  $("#pgrid").innerHTML=list.slice(0,pshown).map(p=>`<figure data-i="${FOTOS.indexOf(p)}"><img loading="lazy" src="${p.src}" width="${p.w||''}" height="${p.h||''}" alt="${p.title||''}"></figure>`).join("");
+  $("#pgrid").querySelectorAll("figure").forEach(f=>f.onclick=()=>openPhoto(list,list.indexOf(FOTOS[f.dataset.i])));
+}
+
+function renderServicios(){
+  document.querySelectorAll(".svc[data-cat]").forEach(card=>{
+    const c=card.dataset.cat, list=VIDEOS.filter(v=>v.cat===c);
+    if(list[0]) card.querySelector(".bg").style.backgroundImage=`url(${thumb(list[0].id)})`;
+    card.querySelector(".go").textContent=list.length>=3?`Ver ${list.length} videos →`:"Ver trabajos →";
+    const go=()=>{ vcat=list.length?c:"todos"; vmarca=""; vanio=""; shown=12; renderVFilters(); renderVideos(); document.getElementById("video").scrollIntoView({behavior:"smooth"}); };
+    card.onclick=e=>{ if(e.target.closest(".quote")) return; go(); };
+    card.onkeydown=e=>{ if(e.key==="Enter"||e.key===" "){e.preventDefault();go();} };
+    const q=card.querySelector(".quote"), name=card.querySelector("h3").textContent;
+    if(CONTACTO.whatsapp){ q.href="https://wa.me/"+CONTACTO.whatsapp+"?text="+encodeURIComponent(`Hola Carlos, vi tu portafolio y quiero cotizar: ${name}.`); q.target="_blank"; q.rel="noopener"; }
+  });
+}
+function renderContact(){
+  const rows=[];
+  if(CONTACTO.whatsapp){ const u="https://wa.me/"+CONTACTO.whatsapp+"?text="+encodeURIComponent("Hola Carlos, vi tu portafolio y quiero cotizar un proyecto."); rows.push(["WhatsApp","+"+CONTACTO.whatsapp,u]); $("#wa").href=u; $("#wa").target="_blank"; }
+  else $("#wa").style.display="none";
+  if(CONTACTO.email) rows.push(["Correo",CONTACTO.email,"mailto:"+CONTACTO.email]);
+  if(CONTACTO.instagram) rows.push(["Instagram","Instagram",CONTACTO.instagram]);
+  if(CONTACTO.facebook) rows.push(["Facebook","Carlos Alaniz Fotografía",CONTACTO.facebook]);
+  if(CONTACTO.youtube) rows.push(["YouTube","YouTube",CONTACTO.youtube]);
+  if(CONTACTO.tiktok) rows.push(["TikTok","TikTok",CONTACTO.tiktok]);
+  $("#clist").innerHTML=rows.map(([k,v,u])=>`<a href="${u}" target="_blank" rel="noopener"><span>${v}</span><small>${k} ↗</small></a>`).join("");
+}
+
+$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="fotos/m/${s}.jpg" alt="Carlos Alaniz trabajando"></button>`).join("");
+$("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:`fotos/g/${s}.jpg`,cat:"Detrás de cámaras",title:"Carlos Alaniz en acción"})),+b.dataset.i));
+$("#track").innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${c}</span>`).join("");
+$("#statVideos").textContent=VIDEOS.length+"+";
+$("#yr").textContent=new Date().getFullYear();
+if(HERO_VIDEO) $("#heroBg").insertAdjacentHTML("afterbegin",`<iframe src="https://drive.google.com/file/d/${HERO_VIDEO}/preview" allow="autoplay"></iframe>`);
+else document.querySelector(".hero .wrap").insertAdjacentHTML("afterbegin",`<div class="hero-slides">${[1,2,3,4,5,6].map(n=>`<img src="img/portada/portada-${n}.jpg" alt="" loading="${n===1?"eager":"lazy"}">`).join("")}</div>`);
+if(RETRATO) $("#portrait").innerHTML=`<img src="${RETRATO}" alt="Carlos Alaniz">`;
+
+renderVFilters(); renderVideos(); renderPhotos(); renderContact(); renderServicios();
+
+/* Títulos de videos desde Google Sheets (si falla, usa la lista de arriba) */
+function parseCSV(s){const r=[];let row=[],f="",q=false;for(let i=0;i<s.length;i++){const c=s[i];
+  if(q){if(c=='"'){if(s[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c=='"')q=true;else if(c==','){row.push(f);f=""}else if(c=='\n'){row.push(f);r.push(row);row=[];f=""}else if(c!='\r')f+=c}
+  if(f||row.length){row.push(f);r.push(row)}return r}
+async function cargarHoja(){
+  if(!HOJA_TITULOS) return;
+  try{
+    const res=await fetch(`https://docs.google.com/spreadsheets/d/${HOJA_TITULOS}/gviz/tq?tqx=out:csv&_=${Date.now()}`);
+    if(!res.ok) return;
+    const rows=parseCSV(await res.text()); if(rows.length<2) return;
+    const inv=Object.fromEntries(Object.entries(CATEGORIAS).map(([k,v])=>[v.toLowerCase(),k]));
+    const list=[];
+    for(const r of rows.slice(1)){
+      const [mostrar,cat,client,title,year,o,id]=r.map(x=>(x||"").trim());
+      if(!id||/^no$/i.test(mostrar)) continue;
+      list.push({id,cat:inv[cat.toLowerCase()]||"comercial",client,title,year,o:/^v/i.test(o)?"V":"H"});
+    }
+    if(list.length){ VIDEOS.length=0; VIDEOS.push(...list); $("#statVideos").textContent=VIDEOS.length+"+"; renderVFilters(); renderVideos(); }
+  }catch(e){}
+}
+cargarHoja();
+
+addEventListener("scroll",()=>$("#nav").classList.toggle("solid",scrollY>40));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+
+/* ---- Enlaces para compartir ---- */
+function toast(m){ let t=document.getElementById("toast"); if(!t){ t=document.createElement("div"); t.id="toast"; t.className="toast"; document.body.appendChild(t); } t.textContent=m; t.classList.add("show"); clearTimeout(t._h); t._h=setTimeout(()=>t.classList.remove("show"),1800); }
+function copyText(t){ const ok=()=>toast("Enlace copiado"); if(navigator.clipboard){ navigator.clipboard.writeText(t).then(ok).catch(()=>prompt("Copia este enlace:",t)); } else prompt("Copia este enlace:",t); }
+function siteBase(){ return location.origin+location.pathname; }
+$("#vshare").onclick=()=>copyText(siteBase()+"#vcat="+encodeURIComponent(vcat));
+$("#pshare").onclick=()=>copyText(siteBase()+(pcat==="Bodas"&&pboda!=="Todas" ? "#pareja="+encodeURIComponent(pboda) : "#fotos="+encodeURIComponent(pcat)));
+const _openVideoBase=openVideo;
+let vnlist=[], vidx=0, vnav=false;
+function stepVideo(d){ const n=vnlist.length; if(n<2) return; vidx=(vidx+d+n)%n; vnav=true; openVideo(vnlist[vidx]); }
+function stepAny(d){ if(plist.length>1) stepPhoto(d); else stepVideo(d); }
+(function(){ const cap=document.querySelector("#modal .cap"); let sx=0, sy=0, on=false;
+  cap.addEventListener("pointerdown",e=>{ sx=e.clientX; sy=e.clientY; on=true; });
+  cap.addEventListener("pointerup",e=>{ if(!on) return; on=false; const dx=e.clientX-sx, dy=e.clientY-sy;
+    if(plist.length<1 && Math.abs(dx)>60 && Math.abs(dx)>Math.abs(dy)*1.5) stepVideo(dx<0?1:-1); });
+  cap.addEventListener("pointercancel",()=>{ on=false; });
+})();
+openVideo=function(v){
+  if(vnav){ vnav=false; } else {
+    const cards=[...document.querySelectorAll("#vgrid .vcard")].map(c=>VIDEOS[c.dataset.i]).filter(Boolean);
+    vnlist = cards.includes(v) ? cards : [v]; vidx = Math.max(0, vnlist.indexOf(v));
+  }
+  _openVideoBase(v);
+  const many=vnlist.length>1; $("#mprev").hidden=$("#mnext").hidden=!many;
+  $("#mcount").textContent=many?(vidx+1)+" / "+vnlist.length:"";
+  const link=siteBase()+"#video="+encodeURIComponent(v.id);
+  $("#mwa").href="https://wa.me/?text="+encodeURIComponent(`${v.client} · ${v.title}: ${link}`);
+  $("#mcopy").onclick=()=>copyText(link);
+  $("#mshare").hidden=false;
+};
+const _closeModalBase=closeModal;
+closeModal=function(){ _closeModalBase(); $("#mshare").hidden=true; };
+const _openPhotoBase=openPhoto;
+openPhoto=function(l,i){ $("#mshare").hidden=true; _openPhotoBase(l,i); };
+/* ---- Visor: el gesto o botón Atrás cierra el visor en vez de salir de la página ---- */
+let modalHist=false;
+function markModal(){ if(!modalHist){ history.pushState({modal:1},""); modalHist=true; } }
+const _openVideoView=openVideo;
+openVideo=function(v){ const old=document.querySelector("#mframe video"), playing=vnav&&old&&!old.paused, swap=vnav;
+  _openVideoView(v); $("#mframe").style.transform=""; markModal();
+  const nv=document.querySelector("#mframe video");
+  if(nv && swap){ /* al cambiar de video no mostrar la miniatura: fundido desde negro al primer cuadro */
+    nv.style.opacity="0";
+    const show=()=>{ nv.style.transition="opacity .25s ease"; nv.style.opacity="1"; };
+    if(nv.readyState>=2) show(); else { nv.addEventListener("loadeddata",show,{once:true}); setTimeout(show,500); } /* iPhone no carga el cuadro hasta dar play: sin esto quedaría oculto, sin controles */
+    if(playing) nv.play().catch(()=>{}); } };
+const _openPhotoView=openPhoto;
+openPhoto=function(l,i){ _openPhotoView(l,i); markModal(); };
+const _closeModalView=closeModal;
+closeModal=function(fromBack){ _closeModalView(); if(modalHist){ modalHist=false; if(fromBack!==true) history.back(); } };
+addEventListener("popstate",()=>{ if(modalHist) closeModal(true); });
+/* Deslizar sobre el video para pasar al siguiente (sin tocar la barra de controles) */
+(function(){ const f=$("#mframe"); let x0=null,y0=0,h=false;
+  const reset=()=>{ x0=null; h=false; f.style.transition="transform .2s ease"; f.style.transform=""; };
+  f.addEventListener("touchstart",e=>{ x0=null; h=false; f.style.transition="none";
+    if(plist.length||vnlist.length<2||e.touches.length>1||document.fullscreenElement) return;
+    const t=e.touches[0]; if(t.clientY>f.getBoundingClientRect().bottom-72) return;
+    x0=t.clientX; y0=t.clientY; },{passive:true});
+  f.addEventListener("touchmove",e=>{ if(x0===null) return; if(e.touches.length>1){ reset(); return; }
+    const dx=e.touches[0].clientX-x0, dy=e.touches[0].clientY-y0;
+    if(!h&&Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.4) h=true;
+    if(h) f.style.transform=`translateX(${dx}px)`; },{passive:true});
+  f.addEventListener("touchend",e=>{ if(x0===null) return; const dx=e.changedTouches[0].clientX-x0, go=h&&Math.abs(dx)>60; reset();
+    if(go){ f.style.transition="none"; stepVideo(dx<0?1:-1); } },{passive:true});
+  f.addEventListener("touchcancel",()=>{ if(x0!==null) reset(); },{passive:true});
+})();
+/* ---- Logo como marca de agua sobre los videos ---- */
+const _openVideoWM=openVideo;
+openVideo=function(v){ _openVideoWM(v); $("#mframe").insertAdjacentHTML("beforeend",`<img class="wm" src="img/logo-dianas.png" alt="" aria-hidden="true">`); };
+/* Abrir la sección o el video que venga en el enlace */
+(function(){
+  const h=decodeURIComponent(location.hash.slice(1));
+  if(!h) return;
+  const [k,...r]=h.split("="); const val=r.join("=");
+  const go=id=>setTimeout(()=>document.getElementById(id)?.scrollIntoView({behavior:"smooth"}),200);
+  if(k==="video"){ const v=VIDEOS.find(x=>x.id===val); if(v){ go("video"); setTimeout(()=>openVideo(v),400); } }
+  else if(k==="vcat"){ if(val==="destacados"||val==="todos"||VIDEOS.some(v=>v.cat===val)){ vcat=val; vmarca=""; vanio=""; shown=12; renderVFilters(); renderVideos(); go("video"); } }
+  else if(k==="fotos"){ if(FOTOS.some(p=>p.cat===val)){ pcat=val; pboda="Todas"; pshown=18; renderPhotos(); go("fotografia"); } }
+  else if(k==="pareja"){ if(FOTOS.some(p=>p.cat==="Bodas"&&p.title===val)){ pcat="Bodas"; pboda=val; pshown=18; renderPhotos(); go("fotografia"); } }
+})();
+
+/* ---- Medición (solo se activa si pones los IDs en TRACKING) ---- */
+if(TRACKING.metaPixel){ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js"); fbq("init",TRACKING.metaPixel); fbq("track","PageView"); }
+if(TRACKING.ga4){ const g=document.createElement("script"); g.async=true; g.src="https://www.googletagmanager.com/gtag/js?id="+TRACKING.ga4; document.head.appendChild(g); window.dataLayer=window.dataLayer||[]; window.gtag=function(){dataLayer.push(arguments)}; gtag("js",new Date()); gtag("config",TRACKING.ga4); }
+function track(ev,params){ if(TRACKING.metaPixel&&window.fbq) fbq("trackCustom",ev,params||{}); if(TRACKING.ga4&&window.gtag) gtag("event",ev,params||{}); }
+document.addEventListener("click",e=>{ const a=e.target.closest("a[href*='wa.me'], a[data-track]"); if(!a) return; track(a.dataset.track||"whatsapp_click",{url:a.href.slice(0,120)}); });
+
+/* ---- Testimonios (la sección aparece solo si hay testimonios) ---- */
+if(TESTIMONIOS.length){
+  document.getElementById("testimonios").hidden=false;
+  document.getElementById("tgrid").innerHTML=TESTIMONIOS.map(t=>`<figure class="tcard"><blockquote>“${t.texto}”</blockquote><figcaption><b>${t.nombre}</b>${t.cargo?`<small>${t.cargo}</small>`:""}</figcaption></figure>`).join("");
+}
+</script>
+<script src="i18n.js" defer></script>
+</body>
+</html>
