@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /elegir/
 
 Sitemap: https://dianasfilms.com/sitemap.xml

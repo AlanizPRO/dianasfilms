@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Elegir videos · Dianas Films</title>
+<link rel="icon" href="../img/icono.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fbfbf9;--card:#fff;--line:#dddcd6;--text:#141414;--muted:#66655f;--ok:#141414;--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;font-weight:400;line-height:1.5;padding-bottom:110px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 16px}
+header{padding:22px 0 10px;display:flex;align-items:center;gap:14px}
+header img{height:52px;width:auto}
+h1{font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:clamp(1.7rem,5vw,2.4rem);line-height:1.1}
+.intro{color:var(--muted);margin:10px 0 18px;max-width:640px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.bar button{border:1px solid var(--line);background:var(--card);color:var(--text);padding:8px 12px;font:500 .78rem Inter;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;cursor:pointer}
+.bar button.on{background:var(--text);color:#fff;border-color:var(--text)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:8px}}
+.card{position:relative;background:var(--card);border:2px solid var(--line);border-radius:10px;overflow:hidden;cursor:pointer;transition:border-color .15s,opacity .15s;user-select:none}
+.card.on{border-color:var(--text)}
+.card:not(.on){opacity:.55}
+.card .ph{aspect-ratio:16/9;background:#e9e8e3 center/cover no-repeat}
+.card .info{padding:8px 10px 10px}
+.card small{display:block;color:var(--muted);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
+.card b{display:block;font-weight:600;font-size:.92rem;line-height:1.25;margin-top:2px}
+.check{position:absolute;top:8px;left:8px;width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.92);border:2px solid var(--text);display:grid;place-items:center;font-size:17px;font-weight:700}
+.card.on .check{background:var(--text);color:#fff}
+.card:not(.on) .check::after{content:""}
+.card.on .check::after{content:"✓"}
+.ver{position:absolute;top:8px;right:8px;background:rgba(20,20,20,.75);color:#fff;border:0;border-radius:999px;padding:6px 10px;font:500 .7rem Inter;cursor:pointer}
+.num{position:absolute;bottom:62px;right:8px;background:rgba(255,255,255,.9);font-size:.66rem;padding:2px 6px;border-radius:6px;color:var(--muted)}
+.foot{position:fixed;left:0;right:0;bottom:0;background:rgba(251,251,249,.97);border-top:1px solid var(--line);padding:12px 0}
+.foot .wrap{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:space-between}
+.foot span{font-weight:500}
+@media (max-width:560px){.foot span{width:100%;font-size:.85rem}.foot .acts{width:100%;flex-wrap:nowrap}.foot .btn{flex:1;padding:11px 10px;font-size:.76rem}.foot .btn.sec{flex:0 0 auto}}
+.foot .acts{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:0;border-radius:999px;padding:12px 18px;font:600 .82rem Inter;cursor:pointer}
+.btn.wa{background:var(--wa);color:#fff}
+.btn.sec{background:transparent;border:1px solid var(--text);color:var(--text)}
+dialog{border:0;border-radius:12px;padding:0;max-width:min(900px,94vw);width:100%;background:#000}
+dialog video{display:block;width:100%;max-height:80vh;background:#000}
+dialog::backdrop{background:rgba(0,0,0,.8)}
+dialog button{position:absolute;top:8px;right:8px;background:#fff;border:0;border-radius:999px;padding:6px 12px;font:600 .8rem Inter;cursor:pointer;z-index:2}
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%);background:var(--text);color:#fff;padding:10px 16px;border-radius:999px;font-size:.85rem;opacity:0;transition:opacity .2s;pointer-events:none}
+.toast.show{opacity:1}
+.err{color:#a11;padding:20px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="../img/logo-negro.png" alt="Dianas Films"><h1>Elegir videos para la página</h1></header>
+  <p class="intro">Toca un video para marcarlo o desmarcarlo. Los marcados con ✓ son los que saldrán en dianasfilms.com. Usa "Ver" para mirar el video. Cuando termines, toca <b>Enviar selección</b> y manda el mensaje de WhatsApp que se abre.</p>
+  <div class="bar" id="filtros"></div>
+  <div class="grid" id="grid"><p class="err" id="cargando">Cargando videos…</p></div>
+</div>
+<div class="foot"><div class="wrap">
+  <span id="cuenta"></span>
+  <div class="acts">
+    <button class="btn sec" id="copiar">Copiar lista</button>
+    <button class="btn wa" id="enviar">Enviar selección</button>
+  </div>
+</div></div>
+<dialog id="visor"><button id="cerrar">Cerrar ✕</button><video id="video" controls playsinline></video></dialog>
+<div class="toast" id="toast"></div>
+<script>
+const WHATSAPP = "50588039928";   // a quién le llega la selección (Carlos)
+const CLAVE = "dianasfilms-seleccion";
+const CATS = {todos:"Todos",corporativo:"Eventos corporativos",comercial:"Comerciales y marca",redes:"Contenido para redes",conciertos:"Conciertos y cultura",social:"15 años y sociales"};
+const $ = s => document.querySelector(s);
+let videos = [], marcados = new Set(), cat = "todos";
+
+function guardarLocal(){ try{ localStorage.setItem(CLAVE, JSON.stringify([...marcados])); }catch(e){} }
+function leerLocal(){ try{ const v = JSON.parse(localStorage.getItem(CLAVE)); return Array.isArray(v) ? v : null; }catch(e){ return null; } }
+function toast(t){ const el=$("#toast"); el.textContent=t; el.classList.add("show"); clearTimeout(el._t); el._t=setTimeout(()=>el.classList.remove("show"),1800); }
+
+function pintarFiltros(){
+  const presentes = ["todos", ...Object.keys(CATS).filter(c => c!=="todos" && videos.some(v=>v.cat===c))];
+  $("#filtros").innerHTML = presentes.map(c=>`<button data-c="${c}" class="${c===cat?"on":""}">${CATS[c]||c}</button>`).join("");
+  $("#filtros").querySelectorAll("button").forEach(b=>b.onclick=()=>{ cat=b.dataset.c; pintarFiltros(); pintar(); });
+}
+function pintar(){
+  const lista = videos.filter(v => cat==="todos" || v.cat===cat);
+  $("#grid").innerHTML = lista.map(v=>`
+    <div class="card ${marcados.has(v.id)?"on":""}" data-id="${v.id}">
+      <div class="ph" style="background-image:url('${v.thumb}')"></div>
+      <span class="check"></span><button class="ver" data-v="${v.video}">▶ Ver</button>
+      <span class="num">#${v.n}</span>
+      <div class="info"><small>${v.client}${v.year?" · "+v.year:""}</small><b>${v.title}</b></div>
+    </div>`).join("");
+  $("#grid").querySelectorAll(".card").forEach(c=>c.onclick=e=>{
+    if(e.target.closest(".ver")){ abrir(e.target.closest(".ver").dataset.v); return; }
+    const id=c.dataset.id; marcados.has(id)?marcados.delete(id):marcados.add(id);
+    c.classList.toggle("on"); guardarLocal(); contar();
+  });
+  contar();
+}
+function contar(){ $("#cuenta").textContent = `${marcados.size} de ${videos.length} videos marcados`; }
+function abrir(src){ const v=$("#video"); v.src=src; $("#visor").showModal(); v.play().catch(()=>{}); }
+$("#cerrar").onclick=()=>{ const v=$("#video"); v.pause(); v.removeAttribute("src"); v.load(); $("#visor").close(); };
+
+function mensaje(){
+  const elegidos = videos.filter(v=>marcados.has(v.id));
+  const codigos = elegidos.map(v=>v.n).sort((a,b)=>a-b).join(",");
+  const lineas = elegidos.map(v=>`#${v.n} ${v.client} · ${v.title}${v.year?" ("+v.year+")":""}`);
+  return `Hola Carlos, esta es mi selección de videos para la página de Dianas Films (${elegidos.length} videos):\n\nCódigos: ${codigos}\n\n${lineas.join("\n")}`;
+}
+$("#enviar").onclick=()=>{
+  if(!marcados.size){ toast("Marca al menos un video"); return; }
+  window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(mensaje()), "_blank");
+};
+$("#copiar").onclick=async()=>{
+  try{ await navigator.clipboard.writeText(mensaje()); toast("Lista copiada"); }
+  catch(e){ prompt("Copia la lista:", mensaje()); }
+};
+
+fetch("videos.json?v="+Date.now()).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); }).then(data=>{
+  videos = data;
+  const local = leerLocal();
+  marcados = new Set(local ? local.filter(id=>videos.some(v=>v.id===id)) : videos.filter(v=>v.activo).map(v=>v.id));
+  pintarFiltros(); pintar();
+}).catch(err=>{ $("#grid").innerHTML = `<p class="err">No se pudieron cargar los videos (${err.message}). Recarga la página.</p>`; });
+</script>
+</body>
+</html>
