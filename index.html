@@ -150,6 +150,7 @@ section{padding:110px 0}
 .about{display:grid;grid-template-columns:1fr 1.2fr;gap:60px;align-items:center}
 .portrait{aspect-ratio:4/5;background:linear-gradient(160deg,#25211b,#121214);border:1px solid var(--line);display:flex;align-items:flex-end;padding:24px;color:var(--muted);font-size:.85rem;position:relative;overflow:hidden}
 .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 8%}
+.portrait img[src*="diana-portada"]{object-position:72% 40%}
 .about h2{font-size:clamp(2.6rem,6vw,4.6rem);margin:10px 0 22px}
 .about p{color:#c9c9ce;margin-bottom:16px;font-size:1.05rem}
 
@@ -298,8 +299,8 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 /* Portada en 3 partes */
 .hx{padding:0!important;min-height:0}
 .hx .hx-grid{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;padding-top:84px}
-.hx-main{margin:0;overflow:hidden;position:relative;aspect-ratio:3/2}
-.hx-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;filter:grayscale(1) contrast(1.05);opacity:0;transition:opacity 1.6s ease}
+.hx-main{margin:0;overflow:hidden;position:relative;aspect-ratio:16/9;background:#000}
+.hx-main img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity 1.6s ease;transform:scale(1.1)}
 .hx-main img.on{opacity:1}
 .hx-text{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:24px 28px}
 .hx-line{width:44px;height:2px;background:#f1f1ef;margin-bottom:26px}
@@ -364,7 +365,7 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
 
 <header class="hero hx" id="inicio">
   <div class="hx-grid">
-    <figure class="hx-main" id="dianaSlider"><img src="img/diana-portada.jpg" alt="Diana, de Dianas Films" class="on" loading="eager"><img src="img/diana-s1.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s2.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s3.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s4.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s5.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s6.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s7.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s8.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s9.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s10.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s11.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s12.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s13.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s14.jpg" alt="Diana, de Dianas Films" loading="lazy"><img src="img/diana-s15.jpg" alt="Diana, de Dianas Films" loading="lazy"></figure>
+    <figure class="hx-main" id="dianaSlider"><img src="https://carlosalanizfotografia.com/img/thumbs/131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe.jpg" alt="Producción de Dianas Films para Moutai" class="on" loading="eager"><img src="https://carlosalanizfotografia.com/img/thumbs/1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4.jpg" alt="Producción de Dianas Films para Mordor" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2.jpg" alt="Producción de Dianas Films para Holcim" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD.jpg" alt="Producción de Dianas Films para Unilever" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh.jpg" alt="Producción de Dianas Films para Tendencia Telecomunicaciones" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T.jpg" alt="Producción de Dianas Films para Gustazo" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K.jpg" alt="Producción de Dianas Films para Mordor" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu.jpg" alt="Producción de Dianas Films para TRESemmé" loading="lazy"></figure>
     <div class="hx-text">
       <span class="hx-line"></span>
       <h1><span class="t1">Imágenes</span><span class="t2">que dejan</span><span class="t3">huella.</span></h1>
@@ -372,7 +373,7 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
       <p>En Dianas Films producimos video para marcas, empresas e instituciones en Nicaragua: coberturas de eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años detrás de cámara, con una mirada cinematográfica en cada proyecto.</p>
       <div class="cta"><a href="#video" class="btn hx-play"><span>▷</span> Ver portafolio</a><a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a></div>
     </div>
-    <div class="hx-collage" aria-hidden="true"><img src="img/collage/1.jpg" alt=""><img src="img/diana-s9.jpg" alt=""><img src="img/collage/3.jpg" alt=""><img src="img/collage/4.jpg" alt=""><img src="img/collage/5.jpg" alt=""></div>
+    <div class="hx-collage" aria-hidden="true"><img src="https://carlosalanizfotografia.com/img/thumbs/1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD.jpg" alt=""><img src="img/collage/3.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1NDw4qkXwgI8KIXnl76Bw9qxiQDC0qDOM.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY.jpg" alt=""></div>
   </div>
 </header>
 <div class="tiles" role="navigation" aria-label="Explora nuestro trabajo">
@@ -533,7 +534,7 @@ const CONTACTO = {
 };
 const HOJA_TITULOS = ""; // desactivado: Carlos prefiere que Claude edite todo desde el chat
 const HERO_VIDEO = "";     // id de Drive de un video para el fondo del inicio (opcional)
-const RETRATO = "img/diana-carlos.jpg";  // tu foto para "Sobre mí"
+const RETRATO = "img/diana-portada.jpg";  // tu foto para "Sobre mí"
 const DETRAS = ["bts-2-17", "bts-3-7", "bts-1-8", "bts-3-9", "bts-2-0", "bts-3-11", "bts-1-14", "bts-3-12", "bts-1-18", "bts-3-14", "bts-2-29", "bts-3-16", "bts-1-28", "bts-3-17", "bts-2-10", "bts-3-18", "bts-1-0", "bts-3-20", "bts-1-7", "bts-3-21", "bts-1-9", "bts-3-22", "bts-1-12", "bts-3-23", "bts-1-22", "bts-1-27", "bts-2-23"];  // fotos de "Detrás de cámaras" (carpeta https://carlosalanizfotografia.com/fotos/)
 
 // Videos destacados (el primero sale en grande). Se muestran al entrar a la sección.
@@ -699,7 +700,7 @@ $("#track").innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${c}</span>`).join
 $("#statVideos").textContent=VIDEOS.length+"+";
 $("#yr").textContent=new Date().getFullYear();
 if(HERO_VIDEO) $("#heroBg").insertAdjacentHTML("afterbegin",`<iframe src="https://drive.google.com/file/d/${HERO_VIDEO}/preview" allow="autoplay"></iframe>`);
-if(RETRATO) $("#portrait").innerHTML=`<img src="${RETRATO}" alt="Carlos Alaniz">`;
+if(RETRATO) $("#portrait").innerHTML=`<img src="${RETRATO}" alt="Diana Bojorge, propietaria de Dianas Films">`;
 
 renderVFilters(); renderVideos(); renderPhotos(); renderContact(); renderServicios();
 
@@ -832,6 +833,6 @@ if(TESTIMONIOS.length){
 }
 </script>
 <script src="i18n.js" defer></script>
-<script>/* Slider de fotos de Diana: cambia cada 8 s con fundido */(function(){var b=document.getElementById("dianaSlider");if(!b)return;var im=b.querySelectorAll("img"),i=0;if(im.length<2)return;setInterval(function(){im[i].classList.remove("on");i=(i+1)%im.length;im[i].classList.add("on")},8000)})();</script>
+<script>/* Slider de trabajos de portada: cambia cada 8 s con fundido */(function(){var b=document.getElementById("dianaSlider");if(!b)return;var im=b.querySelectorAll("img"),i=0;if(im.length<2)return;setInterval(function(){im[i].classList.remove("on");i=(i+1)%im.length;im[i].classList.add("on")},8000)})();</script>
 </body>
 </html>
