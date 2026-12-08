@@ -852,5 +852,6 @@ if(TESTIMONIOS.length){
 </script>
 <script src="i18n.js" defer></script>
 <script>/* Slider de trabajos de portada: cambia cada 8 s con fundido */(function(){var b=document.getElementById("dianaSlider");if(!b)return;var im=b.querySelectorAll("img"),i=0;if(im.length<2)return;setInterval(function(){im[i].classList.remove("on");i=(i+1)%im.length;im[i].classList.add("on")},8000)})();</script>
+<script>/* Un solo video con sonido a la vez: al reproducir uno, se pausan los demás (no afecta el video de fondo de la portada) */document.addEventListener("play",function(e){var t=e.target;if(!t||t.tagName!=="VIDEO"&&t.tagName!=="AUDIO"||(t.muted&&t.autoplay))return;document.querySelectorAll("video,audio").forEach(function(v){if(v!==t&&!v.paused&&!(v.muted&&v.autoplay))v.pause()})},true);</script>
 </body>
 </html>
