@@ -14,6 +14,8 @@ const D = {
 "Dianas Films · Productora audiovisual":"Dianas Films · Video production company",
 "Correo de ventas":"Sales email",
 "Tu marca":"Your brand",
+"Han confiado en nosotros":"Trusted by",
+"Video para marcas, empresas e instituciones: eventos corporativos, comerciales y contenido para redes, con mirada de cine.":"Video for brands, companies and institutions: corporate events, commercials and social content, with a cinematic eye.",
 "Imágenes":"Images",
 "que dejan":"that leave",
 "huella.":"a mark.",

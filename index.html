@@ -322,6 +322,26 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
   .hx-text{padding:30px 18px 26px}
   .hx-collage{height:120px}
 }
+/* Portada con video (estilo productora) */
+.hv{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;padding:0!important;overflow:hidden;background:#000}
+.hv-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
+.hv-shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(0,0,0,.78) 0%,rgba(0,0,0,.45) 45%,rgba(0,0,0,.1) 100%),linear-gradient(0deg,rgba(0,0,0,.85) 0%,rgba(0,0,0,0) 45%)}
+.hv-in{position:relative;z-index:2;padding-bottom:40px}
+.hv h1{margin:14px 0 18px;font-size:inherit}
+.hv h1 span{display:block}
+.hv .t1{font-family:Inter,sans-serif;font-weight:300;font-size:clamp(1.6rem,3vw,2.8rem);letter-spacing:.32em;text-transform:uppercase;color:#fff}
+.hv .t2{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:500;font-size:clamp(1.2rem,2vw,1.8rem);color:#d6d6d0;margin:4px 0 0}
+.hv .t3{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:600;font-size:clamp(3.2rem,8vw,7rem);line-height:.95;color:#fff;letter-spacing:-.01em}
+.hv p{max-width:520px;color:#e2e2dc!important;font-size:1.02rem;margin:0}
+.hv .cta{margin-top:26px;display:flex;flex-wrap:wrap;gap:12px}
+.hv-play{color:#fff;border-color:rgba(255,255,255,.6)}
+.hv-play span{display:inline-grid;place-items:center;width:26px;height:26px;border:1px solid currentColor;border-radius:50%;font-size:.65rem;margin-right:6px}
+.hv-clients{position:relative;z-index:2;border-top:1px solid rgba(255,255,255,.14);background:rgba(0,0,0,.55);backdrop-filter:blur(4px)}
+.hv-clients .wrap{display:flex;flex-wrap:wrap;gap:6px 22px;align-items:center;padding-top:16px;padding-bottom:16px}
+.hv-k{font-size:.66rem;letter-spacing:.3em;text-transform:uppercase;color:#a2a29c}
+.hv-list{font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;color:#f1f1ef}
+@media (max-width:860px){.hv{min-height:92svh}.hv-in{padding-bottom:28px}.hv-shade{background:linear-gradient(0deg,rgba(0,0,0,.9) 0%,rgba(0,0,0,.35) 60%,rgba(0,0,0,.2) 100%)}.hv-list{font-size:.72rem;letter-spacing:.1em}}
+@media (prefers-reduced-motion:reduce){.hv-bg{display:none}.hv{background:#000 url(media/reel-poster.jpg) center/cover}}
 /* Accesos con ícono */
 .tiles{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
 .tiles a{display:flex;flex-direction:column;align-items:center;gap:6px;padding:22px 10px;text-decoration:none;color:var(--text);border-right:1px solid var(--line);transition:background .2s}
@@ -363,18 +383,16 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
   </div>
 </nav>
 
-<header class="hero hx" id="inicio">
-  <div class="hx-grid">
-    <figure class="hx-main" id="dianaSlider"><img src="https://carlosalanizfotografia.com/img/thumbs/131kucy7TWAHLhpWN5nZY6wGnlQcqD3Fe.jpg" alt="Producción de Dianas Films para Moutai" class="on" loading="eager"><img src="https://carlosalanizfotografia.com/img/thumbs/1nDS9n4GYgR4kcGuQCJD5gDuM4MDby-R4.jpg" alt="Producción de Dianas Films para Mordor" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1J1Yz2zqQHKPR5u5GfMeiMr2RyJnqmJh2.jpg" alt="Producción de Dianas Films para Holcim" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1YIC9StKfnNCX05zVwbA-GO0fMt2ExgCD.jpg" alt="Producción de Dianas Films para Unilever" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1YGLVBxrJpFYf6AobpwtpIQqf8Z7oFyuh.jpg" alt="Producción de Dianas Films para Tendencia Telecomunicaciones" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1HysA8E9k86GLHXpXxuLrzhVJPwaiLe_T.jpg" alt="Producción de Dianas Films para Gustazo" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1A1wP6jqBzC-vbS2G2Ze9RDspk1oUii1K.jpg" alt="Producción de Dianas Films para Mordor" loading="lazy"><img src="https://carlosalanizfotografia.com/img/thumbs/1d612EGJd2U-bZfkeeThBXs2hmkiSDuwu.jpg" alt="Producción de Dianas Films para TRESemmé" loading="lazy"></figure>
-    <div class="hx-text">
-      <span class="hx-line"></span>
-      <h1><span class="t1">Imágenes</span><span class="t2">que dejan</span><span class="t3">huella.</span></h1>
-      <div class="eyebrow">Productora audiovisual · Nicaragua</div>
-      <p>En Dianas Films producimos video para marcas, empresas e instituciones en Nicaragua: coberturas de eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años detrás de cámara, con una mirada cinematográfica en cada proyecto.</p>
-      <div class="cta"><a href="#video" class="btn hx-play"><span>▷</span> Ver portafolio</a><a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a></div>
-    </div>
-    <div class="hx-collage" aria-hidden="true"><img src="https://carlosalanizfotografia.com/img/thumbs/1fvzfSTYimNuKEUmPJ7qH9yVeCny6ZI1y.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1XgxWdlGTtXD70Aq5IdGgmJS-fGKS6QuD.jpg" alt=""><img src="img/collage/3.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1NDw4qkXwgI8KIXnl76Bw9qxiQDC0qDOM.jpg" alt=""><img src="https://carlosalanizfotografia.com/img/thumbs/1SDXzGjhjnVKuYx-lY2WRahFVuXU78NoY.jpg" alt=""></div>
+<header class="hero hv" id="inicio">
+  <video class="hv-bg" id="heroReel" autoplay muted loop playsinline preload="auto" poster="media/reel-poster.jpg" aria-hidden="true"><source src="media/reel.mp4" type="video/mp4"></video>
+  <div class="hv-shade"></div>
+  <div class="wrap hv-in">
+    <div class="eyebrow">Productora audiovisual · Nicaragua</div>
+    <h1><span class="t1">Imágenes</span><span class="t2">que dejan</span><span class="t3">huella.</span></h1>
+    <p>Video para marcas, empresas e instituciones: eventos corporativos, comerciales y contenido para redes, con mirada de cine.</p>
+    <div class="cta"><a href="#video" class="btn hv-play"><span>▷</span> Ver portafolio</a><a href="#contacto" class="btn primary" data-track="cotizar_hero">Cotiza tu proyecto ▸</a></div>
   </div>
+  <div class="hv-clients"><div class="wrap"><span class="hv-k">Han confiado en nosotros</span><span class="hv-list">Moutai · Holcim · Unilever · Dove · TRESemmé · Mordor · Tendencia · Gustazo · Pulse Media</span></div></div>
 </header>
 <div class="tiles" role="navigation" aria-label="Explora nuestro trabajo">
   <a href="#video" data-cat="corporativo"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5h8v2"/></svg><b>Eventos corporativos</b><small>Lanzamientos · Activaciones · Ferias</small></a>
