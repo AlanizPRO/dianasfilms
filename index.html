@@ -4,19 +4,23 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <script>/* Siempre empezar arriba, salvo que el enlace traiga una sección (#) */if("scrollRestoration" in history)history.scrollRestoration="manual";if(!location.hash)window.scrollTo({top:0,left:0,behavior:"instant"});</script>
-<title>Dianas Films · Productora audiovisual en Nicaragua</title>
-<meta name="description" content="Dianas Films, productora audiovisual en Nicaragua. Eventos corporativos, comerciales, animación y contenido para redes para marcas y empresas.">
-<meta property="og:title" content="Dianas Films · Productora audiovisual">
+<title>Dianas Films | Productora audiovisual y videógrafos en Nicaragua</title>
+<meta name="description" content="Dianas Films, productora audiovisual en Nicaragua: videógrafos y fotógrafos para eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años de experiencia.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="geo.region" content="NI">
+<meta name="geo.placename" content="Nicaragua">
+<meta property="og:title" content="Dianas Films | Productora audiovisual y videógrafos en Nicaragua">
 <meta property="og:description" content="Productora audiovisual en Nicaragua: eventos corporativos, comerciales y contenido para redes.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dianasfilms.com/">
-<meta property="og:image" content="https://carlosalanizfotografia.com/fotos/g/bts-2-19.jpg">
+<meta property="og:image" content="https://dianasfilms.com/media/reel-poster.jpg">
 <meta property="og:locale" content="es_NI">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Dianas Films · Productora audiovisual">
+<meta name="twitter:title" content="Dianas Films | Productora audiovisual y videógrafos en Nicaragua">
 <meta name="twitter:description" content="Productora audiovisual en Nicaragua: eventos corporativos, comerciales y contenido para redes.">
-<meta name="twitter:image" content="https://carlosalanizfotografia.com/fotos/g/bts-2-19.jpg">
+<meta name="twitter:image" content="https://dianasfilms.com/media/reel-poster.jpg">
 <link rel="canonical" href="https://dianasfilms.com/">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["LocalBusiness", "ProfessionalService"], "@id": "https://dianasfilms.com/#negocio", "name": "Dianas Films", "description": "Dianas Films, productora audiovisual en Nicaragua: videógrafos y fotógrafos para eventos corporativos, comerciales, animación y contenido para redes. Más de 20 años de experiencia.", "url": "https://dianasfilms.com/", "image": "https://dianasfilms.com/media/reel-poster.jpg", "logo": "https://dianasfilms.com/img/logo.png", "telephone": "+50588039928", "email": "ventasdianafilms@gmail.com", "address": {"@type": "PostalAddress", "addressCountry": "NI"}, "areaServed": {"@type": "Country", "name": "Nicaragua"}, "priceRange": "$$", "knowsLanguage": ["es", "en"], "serviceType": ["Productora audiovisual", "Videógrafo", "Video corporativo", "Cobertura de eventos", "Comerciales", "Animación", "Contenido para redes sociales", "Fotografía"], "employee": {"@type": "Person", "name": "Carlos Alaniz", "jobTitle": "Fotógrafo y cinematógrafo", "url": "https://carlosalanizfotografia.com/"}, "sameAs": ["https://www.facebook.com/dianasfilms", "https://www.instagram.com/dianasfilms.ni/", "https://carlosalanizfotografia.com/"]}, {"@type": "WebSite", "@id": "https://dianasfilms.com/#web", "url": "https://dianasfilms.com/", "name": "Dianas Films", "inLanguage": "es"}, {"@type": "VideoObject", "name": "Dianas Films · Reel de trabajos", "description": "Reel de la productora audiovisual Dianas Films en Nicaragua: eventos corporativos, comerciales y contenido para marcas.", "thumbnailUrl": "https://dianasfilms.com/media/reel-poster.jpg", "contentUrl": "https://dianasfilms.com/media/reel.mp4", "uploadDate": "2026-12-08", "duration": "PT29S"}]}</script>
 <link rel="icon" href="img/icono.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Bebas+Neue&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -476,7 +480,7 @@ h2 em,h3 em{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-
       <div class="eyebrow">Nosotros</div>
       <h2>Dianas Films</h2>
       <p>Somos una productora audiovisual nicaragüense con más de 20 años de experiencia. Trabajamos con marcas como Moutai, Holcim, Pulse Media, Unilever, Dove y TRESemmé: cubrimos sus eventos, producimos sus comerciales y creamos contenido mensual para sus redes.</p>
-      <p>Dianas Films es de Diana Bojorge, su propietaria, y trabaja junto a Carlos Alaniz, fotógrafo y cinematógrafo. Juntos se encargan de todo el proceso: la idea, el guion, el rodaje, la edición y la entrega en formato horizontal para web y vertical para redes.</p>
+      <p>Dianas Films es de Diana Bojorge, su propietaria, y trabaja junto a <a href="https://carlosalanizfotografia.com/" rel="noopener">Carlos Alaniz</a>, fotógrafo y cinematógrafo. Juntos se encargan de todo el proceso: la idea, el guion, el rodaje, la edición y la entrega en formato horizontal para web y vertical para redes.</p>
     </div>
   </div>
 </section>
@@ -682,7 +686,7 @@ function renderPhotos(){
   } else { pboda="Todas"; if(sub) sub.remove(); }
   const list=FOTOS.filter(p=>(pcat==="Todas"||p.cat===pcat)&&(pboda==="Todas"||p.title===pboda));
   $("#pmore").style.display=list.length>pshown?"":"none";
-  $("#pgrid").innerHTML=list.slice(0,pshown).map(p=>`<figure data-i="${FOTOS.indexOf(p)}"><img loading="lazy" src="${p.src}" width="${p.w||''}" height="${p.h||''}" alt="${p.title||''}"></figure>`).join("");
+  $("#pgrid").innerHTML=list.slice(0,pshown).map(p=>`<figure data-i="${FOTOS.indexOf(p)}"><img loading="lazy" src="${p.src}" width="${p.w||''}" height="${p.h||''}" alt="${(p.title?p.title+' · ':'')+(p.cat||'Fotografía')} · Dianas Films, Nicaragua"></figure>`).join("");
   $("#pgrid").querySelectorAll("figure").forEach(f=>f.onclick=()=>openPhoto(list,list.indexOf(FOTOS[f.dataset.i])));
 }
 
@@ -713,7 +717,7 @@ function renderContact(){
 }
 
 const fotoDetras=(s,t)=>s.startsWith("local:")?`img/detras/${t}/${s.slice(6)}.jpg`:`https://carlosalanizfotografia.com/fotos/${t}/${s}.jpg`;
-$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="${fotoDetras(s,'m')}" alt="Dianas Films en el set"></button>`).join("");
+$("#bts").innerHTML=DETRAS.map((s,i)=>`<button data-i="${i}" aria-label="Ver foto"><img loading="lazy" src="${fotoDetras(s,'m')}" alt="Dianas Films, productora audiovisual en Nicaragua, en rodaje"></button>`).join("");
 $("#bts").querySelectorAll("button").forEach(b=>b.onclick=()=>openPhoto(DETRAS.map(s=>({full:fotoDetras(s,'g'),cat:"Detrás de cámaras",title:"Dianas Films en acción"})),+b.dataset.i));
 $("#track").innerHTML=[...CLIENTES,...CLIENTES].map(c=>`<span>${c}</span>`).join("");
 $("#statVideos").textContent=VIDEOS.length+"+";

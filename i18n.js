@@ -8,6 +8,8 @@ const D = {
 "Nosotros":"About us",
 "Somos una productora audiovisual nicaragüense con más de 20 años de experiencia. Trabajamos con marcas como Moutai, Holcim, Pulse Media, Unilever, Dove y TRESemmé: cubrimos sus eventos, producimos sus comerciales y creamos contenido mensual para sus redes.":"We are a Nicaraguan video production company with over 20 years of experience. We work with brands such as Moutai, Holcim, Pulse Media, Unilever, Dove and TRESemmé: we cover their events, produce their commercials and create monthly content for their social media.",
 "Dianas Films es de Diana Bojorge, su propietaria, y trabaja junto a Carlos Alaniz, fotógrafo y cinematógrafo. Juntos se encargan de todo el proceso: la idea, el guion, el rodaje, la edición y la entrega en formato horizontal para web y vertical para redes.":"Dianas Films belongs to Diana Bojorge, its owner, who works together with Carlos Alaniz, photographer and cinematographer. Together they handle the whole process: the idea, the script, the shoot, the edit and the delivery in horizontal format for the web and vertical for social media.",
+"Dianas Films es de Diana Bojorge, su propietaria, y trabaja junto a":"Dianas Films belongs to Diana Bojorge, its owner, who works together with",
+", fotógrafo y cinematógrafo. Juntos se encargan de todo el proceso: la idea, el guion, el rodaje, la edición y la entrega en formato horizontal para web y vertical para redes.":", photographer and cinematographer. Together they handle the whole process: the idea, the script, the shoot, the edit and the delivery in horizontal format for the web and vertical for social media.",
 "Tu marca,":"Your brand,",
 "en":"in",
 "movimiento":"motion",
