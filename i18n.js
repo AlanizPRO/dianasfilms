@@ -107,6 +107,7 @@ const RX = [
 ];
 const WA = "Hola Dianas Films, vi tu portafolio y quiero cotizar un proyecto.";
 D[WA] = "Hi Dianas Films, I saw your portfolio and I'd like to get a quote for a project.";
+D["Pide tu cotización ▸"] = "Get a quote ▸";
 
 let lang = "es";
 try { lang = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang") || "es"; } catch(e){}
